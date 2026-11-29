@@ -74,6 +74,7 @@ jobs:
       contents: write
       pull-requests: write
       actions: write
+      statuses: write
     concurrency:
       group: readme-pr
       cancel-in-progress: false
@@ -132,9 +133,16 @@ jobs:
           fi
           gh run watch "$run_id" --exit-status
 
+          # The dispatched run is not attached to the pull request, so record its
+          # result as a commit status the merge queue can see.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/statuses/$(git rev-parse HEAD)" \
+            -f state=success \
+            -f context=validate \
+            -f description="README regeneration validated"
+
           pr=$(gh pr view "$branch" --json number --jq '.number')
           enqueued=false
-          for _ in $(seq 1 5); do
+          for _ in $(seq 1 10); do
             if gh api graphql -f query='mutation($id:ID!){ enqueuePullRequest(input:{pullRequestId:$id}) { mergeQueueEntry { position state } } }' -f id="$(gh pr view "$pr" --json id --jq '.id')" >/dev/null; then
               enqueued=true
               break
