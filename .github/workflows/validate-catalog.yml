@@ -56,10 +56,10 @@ jobs:
           strict: true
 
       - name: Render README.md
-        uses: cuchi/jinja2-action@v1.3.0
-        with:
-          template: templates/README.md.j2
-          data_file: catalog.yaml
-          data_format: yaml
-          output_file: .build/README.md
-          strict: true
+        run: node .github/scripts/render-readme.mjs
+      - name: Check README.md matches catalog.yaml
+        run: |
+          if ! git diff --exit-code -- README.md; then
+            echo "::error::README.md is out of date. Run 'npm run render' and commit the result."
+            exit 1
+          fi

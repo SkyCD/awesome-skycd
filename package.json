@@ -7,7 +7,8 @@
   "scripts": {
     "test": "node --test",
     "validate": "node .github/scripts/validate-catalog.mjs catalog.yaml",
-    "check-links": "node .github/scripts/check-catalog-links.mjs catalog.yaml"
+    "check-links": "node .github/scripts/check-catalog-links.mjs catalog.yaml",
+    "render": "node .github/scripts/render-readme.mjs"
   },
   "devDependencies": {
     "yaml": "^2.9.1"
