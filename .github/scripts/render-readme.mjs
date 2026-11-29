@@ -14,7 +14,7 @@ const anchor = (name) => name.toLowerCase().replaceAll(' ', '-');
 
 const categories = [...catalog.categories].sort(byName);
 const lines = [
-  '<!-- Generated from catalog.yaml by .github/scripts/render-readme.mjs. Do not edit by hand. -->',
+  '<!-- Generated from catalog.yaml by .github/scripts/render-readme.mjs. CI refreshes this file; edit catalog.yaml instead. -->',
   '# Awesome SkyCD',
   '',
   'SkyCD plugins are distributed by their publishers as NuGet feeds described by a manifest. This list links to publisher-owned manifests; it does not host, mirror or review plugin binaries.',
