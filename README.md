@@ -58,6 +58,7 @@ Surface the details stored inside your files, such as tags, titles, authors, dur
 - [Apple iWork Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.IWork) - Reads Pages, Numbers and Keynote details.
 - [Archive Contents](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Archives) - Lists what is inside archives.
 - [Audio Tags, Cover Art and Audio CDs](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Audio) - Reads audio tags, cover art and CD details.
+- [Config File Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.ConfigFiles) - Extracts structure from configuration files and previews YAML and TOML.
 - [Disk Images](https://github.com/SkyCD/SkyCD.Plugin.Metadata.DiskImages) - Lists files inside disk images.
 - [eBook Metadata and Covers](https://github.com/SkyCD/SkyCD.Plugin.Metadata.EBook) - Reads e-book details and covers.
 - [eComic Metadata and Covers](https://github.com/SkyCD/SkyCD.Plugin.Metadata.EComic) - Reads comic details and covers.
@@ -113,5 +114,3 @@ The response is an open, anonymous list of manifest URLs that matches the plugin
 ## Contributing
 
 Read [CONTRIBUTING.md](https://github.com/SkyCD/awesome-skycd/blob/main/CONTRIBUTING.md) for inclusion criteria, the submission and review process, source moves, removal policy and the contribution checklist. Delisting affects only this list; it never uninstalls anything from a user's machine.
-
-<!-- temporary line to test CI README regeneration -->
