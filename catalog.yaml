@@ -133,6 +133,10 @@ categories:
         description: Imports abeMeda and NeoFinder catalogs.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AbeMeda
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.AbeMeda/plugins.json
+      - name: Advanced Disk Catalog
+        description: Imports ElcomSoft Advanced Disk Catalog databases.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AdvancedDiskCatalog
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.AdvancedDiskCatalog/plugins.json
       - name: Basenji
         description: Imports Basenji databases.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Basenji
