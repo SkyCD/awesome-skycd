@@ -12,7 +12,7 @@
 ## Checklist
 
 - [ ] I read [CONTRIBUTING.md](CONTRIBUTING.md) and the source meets every inclusion criterion.
-- [ ] The change is limited to `catalog.yaml` and the regenerated `README.md`, adds, updates or removes one item, and does not edit `plugins.json`.
+- [ ] The change is limited to `catalog.yaml`, adds, updates or removes one item, and does not edit `README.md` or `plugins.json`.
 - [ ] The item is under an existing category, or the pull request explains the new category.
 - [ ] `source_url` is absolute, HTTPS, stable, points directly at a manifest, and has no credentials, fragment or expiring query.
 - [ ] `project_url` is the public project page.

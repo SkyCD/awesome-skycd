@@ -6,6 +6,7 @@ on:
   pull_request:
   merge_group:
     types: [checks_requested]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -54,12 +55,3 @@ jobs:
           data_format: yaml
           output_file: .build/index.html
           strict: true
-
-      - name: Render README.md
-        run: node .github/scripts/render-readme.mjs
-      - name: Check README.md matches catalog.yaml
-        run: |
-          if ! git diff --exit-code -- README.md; then
-            echo "::error::README.md is out of date. Run 'npm run render' and commit the result."
-            exit 1
-          fi
