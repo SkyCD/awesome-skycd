@@ -58,6 +58,10 @@ categories:
         description: Reads game project and asset details.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.GameDev
         source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.GameDev/plugins.json
+      - name: Config File Metadata
+        description: Extracts structure from configuration files and previews YAML and TOML.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.ConfigFiles
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.ConfigFiles/plugins.json
       - name: HTML Document Metadata
         description: Reads page titles, metadata and text previews.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Html
