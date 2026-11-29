@@ -4,6 +4,12 @@ on:
   push:
     branches: [main]
   pull_request:
+    # README-only pull requests are opened by the render workflow with
+    # GITHUB_TOKEN; their pull_request runs would be parked in action_required
+    # until a human approves them, which would block the merge queue. The
+    # render workflow dispatches this workflow on the bot branch instead.
+    paths-ignore:
+      - README.md
   merge_group:
     types: [checks_requested]
   workflow_dispatch:
