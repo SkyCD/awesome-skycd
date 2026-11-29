@@ -2,7 +2,7 @@
 
 This repository has one source of truth: [`catalog.yaml`](catalog.yaml). It groups plugins into categories; every category has a name and a one-line description, and every item has a name, a one-line description, a public project URL and a publisher-owned manifest URL.
 
-[`README.md`](README.md) and the published `plugins.json` are generated from that file. Do not edit them by hand; the render workflow overwrites `README.md` on every merge and deploys the HTML page and `plugins.json` to GitHub Pages.
+The render workflow automatically publishes the HTML catalog, Markdown list and `plugins.json` to GitHub Pages from that file.
 
 The directory does not host, mirror or review plugin binaries. It does not store package IDs or version history, and it cannot publish an update on a publisher's behalf.
 
@@ -60,7 +60,7 @@ Each proposed source is reviewed against all of the following. A catalog that pa
 ## Propose a listing
 
 1. Fork the repository and create a branch.
-2. Add exactly one item to `catalog.yaml` under the best category, or update or remove one existing item. Do not edit `README.md` or `plugins.json`.
+2. Add exactly one item to `catalog.yaml` under the best category, or update or remove one existing item. The listing is generated from the YAML.
 3. Validate locally:
 
    ```bash
@@ -71,7 +71,7 @@ Each proposed source is reviewed against all of the following. A catalog that pa
 
 4. Open a pull request using the template checklist. Include the publisher, the ownership evidence, the manifest URL, the public project page and the license.
 
-CI rejects a pull request when the YAML is malformed, a field is missing, empty or not a single line, a URL is not an absolute HTTPS URL, two items share a source URL, or two categories share a name. Every category needs a name and a description. CI renders the Pages templates and validates the generated catalog array on pull requests and merge groups. README rendering starts after the merge queue lands the changes on main.
+CI rejects a pull request when the YAML is malformed, a field is missing, empty or not a single line, a URL is not an absolute HTTPS URL, two items share a source URL, or two categories share a name. Every category needs a name and a description. CI renders the Pages templates and validates the generated catalog array on pull requests and merge groups. Publication starts after the merge queue lands the changes on main.
 
 CI installs only the pinned YAML parser with lifecycle scripts disabled. It runs no package scripts and never executes plugin code.
 
@@ -81,8 +81,8 @@ Reviewers then verify identity, ownership, provenance and availability. Reviews 
 
 On every merge that changes `catalog.yaml`, templates, scripts or the renderer, [`.github/workflows/render-catalog.yml`](.github/workflows/render-catalog.yml):
 
-- renders `README.md` from [`templates/README.md.j2`](templates/README.md.j2) and commits it back to `main`;
-- renders `plugins.json` from [`templates/plugins.json.j2`](templates/plugins.json.j2), renders the HTML page from [`templates/index.html.j2`](templates/index.html.j2), and publishes both to GitHub Pages.
+- renders the Markdown list from [`templates/README.md.j2`](templates/README.md.j2);
+- renders `plugins.json` from [`templates/plugins.json.j2`](templates/plugins.json.j2), renders the HTML page from [`templates/index.html.j2`](templates/index.html.j2), and publishes all three files to GitHub Pages.
 
 The published site is:
 
@@ -91,7 +91,7 @@ https://skycd.github.io/awesome-skycd/
 https://skycd.github.io/awesome-skycd/plugins.json
 ```
 
-Repository maintainers must enable GitHub Pages with **Source: GitHub Actions** under **Settings → Pages** before the first deployment. Branch protection must also allow the render workflow to push the generated `README.md` commit, for example with a GitHub Actions bypass rule.
+Repository maintainers must enable GitHub Pages with **Source: GitHub Actions** under **Settings → Pages** before the first deployment.
 
 ## Updates and source moves
 

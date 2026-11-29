@@ -54,3 +54,12 @@ jobs:
           data_format: yaml
           output_file: .build/index.html
           strict: true
+
+      - name: Render README.md
+        uses: cuchi/jinja2-action@v1.3.0
+        with:
+          template: templates/README.md.j2
+          data_file: catalog.yaml
+          data_format: yaml
+          output_file: .build/README.md
+          strict: true
