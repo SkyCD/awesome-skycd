@@ -2,7 +2,7 @@
 
 This repository has one source of truth: [`catalog.yaml`](catalog.yaml). It groups plugins into categories; every category has a name and a one-line description, and every item has a name, a one-line description, a public project URL and a publisher-owned manifest URL.
 
-The render workflow automatically publishes the HTML catalog, Markdown list and `plugins.json` to GitHub Pages from that file.
+The render workflow regenerates `README.md` from that file and publishes the HTML catalog, Markdown list and `plugins.json` to GitHub Pages.
 
 The directory does not host, mirror or review plugin binaries. It does not store package IDs or version history, and it cannot publish an update on a publisher's behalf.
 
@@ -81,7 +81,7 @@ Reviewers then verify identity, ownership, provenance and availability. Reviews 
 
 On every merge that changes `catalog.yaml`, templates, scripts or the renderer, [`.github/workflows/render-catalog.yml`](.github/workflows/render-catalog.yml):
 
-- renders the Markdown list from [`templates/README.md.j2`](templates/README.md.j2);
+- renders `README.md` from [`templates/README.md.j2`](templates/README.md.j2) and commits it back to `main`;
 - renders `plugins.json` from [`templates/plugins.json.j2`](templates/plugins.json.j2), renders the HTML page from [`templates/index.html.j2`](templates/index.html.j2), and publishes all three files to GitHub Pages.
 
 The published site is:
@@ -91,7 +91,7 @@ https://skycd.github.io/awesome-skycd/
 https://skycd.github.io/awesome-skycd/plugins.json
 ```
 
-Repository maintainers must enable GitHub Pages with **Source: GitHub Actions** under **Settings → Pages** before the first deployment.
+Repository maintainers must enable GitHub Pages with **Source: GitHub Actions** under **Settings → Pages** before the first deployment. Branch protection must also allow the readme job to push the generated `README.md` commit, for example with a GitHub Actions bypass rule.
 
 ## Updates and source moves
 

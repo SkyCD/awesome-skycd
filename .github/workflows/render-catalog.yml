@@ -12,11 +12,6 @@ on:
       - .github/workflows/render-catalog.yml
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -25,10 +20,15 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: false
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -72,9 +72,51 @@ jobs:
         with:
           path: .build
 
+  readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install the pinned YAML parser
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Validate catalog.yaml
+        run: node .github/scripts/validate-catalog.mjs catalog.yaml
+      - name: Render README.md
+        uses: cuchi/jinja2-action@v1.3.0
+        with:
+          template: templates/README.md.j2
+          data_file: catalog.yaml
+          data_format: yaml
+          output_file: README.md
+          strict: true
+      - name: Commit regenerated README
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md is already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Render README from catalog.yaml"
+          git push origin HEAD:refs/heads/main
+
   deploy:
     needs: render
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
