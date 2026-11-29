@@ -15,6 +15,7 @@ SkyCD plugins are distributed by their publishers as NuGet feeds described by a 
 
 Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
 
+- [Motion Detector](https://github.com/SkyCD/SkyCD.Plugin.Feature.MotionDetector) - Captures images and video when motion is detected in cameras, files, or network streams.
 - [Web Browser](https://github.com/SkyCD/SkyCD.Plugin.Feature.WebBrowser) - Opens a built-in web browser.
 
 
@@ -64,12 +65,17 @@ Surface the details stored inside your files, such as tags, titles, authors, dur
 - [File Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.FileMetadata) - Reads tags, comments and ratings.
 - [Font Metadata and Previews](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Fonts) - Shows font names and previews.
 - [Game Engine Project and Asset Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.GameDev) - Reads game project and asset details.
+- [HTML Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Html) - Reads page titles, metadata and text previews.
 - [Image Preview and Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Image) - Shows dimensions, tags and previews.
 - [Jupyter Notebook Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Notebook) - Reads notebook details without running code.
+- [Markdown Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Markdown) - Reads front matter, document structure and text previews.
 - [Microsoft Office Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Office) - Reads Office document details.
 - [Microsoft Works Document Metadata and Preview](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Works) - Reads Works documents and shows text.
 - [OpenOffice Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.OpenOffice) - Reads OpenDocument and OpenOffice details.
 - [P2P File Hashes](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Hash) - Computes eD2k, TTH and SHA-256 hashes.
+- [PDF Document Metadata and First-Page Previews](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Pdf) - Reads PDF details and renders first-page previews.
+- [Plain Text Previews and Searchable Excerpts](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Text) - Indexes text excerpts and shows a preview.
+- [Rich Text Format Document Metadata and Preview](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Rtf) - Reads RTF properties and previews the leading text.
 - [Sequencer Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Sequencer) - Reads music projects and tracker files.
 - [Video Metadata and Poster Frames](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Video) - Reads video details and poster frames.
 - [Video Project Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.VideoProjects) - Reads Premiere, After Effects and Resolve projects.
