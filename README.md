@@ -113,3 +113,5 @@ The response is an open, anonymous list of manifest URLs that matches the plugin
 ## Contributing
 
 Read [CONTRIBUTING.md](https://github.com/SkyCD/awesome-skycd/blob/main/CONTRIBUTING.md) for inclusion criteria, the submission and review process, source moves, removal policy and the contribution checklist. Delisting affects only this list; it never uninstalls anything from a user's machine.
+
+<!-- temporary line to test CI README regeneration -->
