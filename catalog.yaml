@@ -240,6 +240,17 @@ categories:
         description: Opens a built-in web browser.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.WebBrowser
         source_url: https://skycd.github.io/SkyCD.Plugin.Feature.WebBrowser/plugins.json
+  - name: AI plugins
+    description: Generate file descriptions through a local agent or an OpenAI-compatible endpoint.
+    items:
+      - name: Agent Description Generation
+        description: Generates file descriptions through a locally installed Agent Client Protocol agent.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Ai.Description
+        source_url: https://skycd.github.io/SkyCD.Plugin.Ai.Description/plugins.json
+      - name: OpenAI-Compatible Description Provider
+        description: Generates file descriptions through a configured OpenAI-compatible endpoint.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Ai.Provider
+        source_url: https://skycd.github.io/SkyCD.Plugin.Ai.Provider/plugins.json
   - name: Sample plugins
     description: Small reference plugins that show how the plugin API and interface contracts fit together, including an options page, a menu command and a blocking dialog. Read them before writing your own plugin, or copy one as a starting point.
     items:
