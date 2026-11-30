@@ -5,10 +5,19 @@ SkyCD plugins are distributed by their publishers as NuGet feeds described by a 
 
 ## Contents
 
+- [AI plugins](#ai-plugins)
 - [Feature plugins](#feature-plugins)
 - [File format plugins](#file-format-plugins)
 - [Metadata plugins](#metadata-plugins)
 - [Sample plugins](#sample-plugins)
+
+
+## AI plugins
+
+Generate file descriptions through a local agent or an OpenAI-compatible endpoint.
+
+- [Agent Description Generation](https://github.com/SkyCD/SkyCD.Plugin.Ai.Description) - Generates file descriptions through a locally installed Agent Client Protocol agent.
+- [OpenAI-Compatible Description Provider](https://github.com/SkyCD/SkyCD.Plugin.Ai.Provider) - Generates file descriptions through a configured OpenAI-compatible endpoint.
 
 
 ## Feature plugins
