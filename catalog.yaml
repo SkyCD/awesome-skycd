@@ -229,6 +229,10 @@ categories:
         description: Imports WinCatalog databases.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WinCatalog
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.WinCatalog/plugins.json
+      - name: Markdown Catalog Export
+        description: Exports the catalog as a Markdown document.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Markdown.Export
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Markdown.Export/plugins.json
   - name: Feature plugins
     description: Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
     items:
