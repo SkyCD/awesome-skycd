@@ -201,6 +201,10 @@ categories:
         description: Imports MyCatalogue databases.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.MyCatalogue
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.MyCatalogue/plugins.json
+      - name: Plain Text List Export
+        description: Exports the current list as aligned or tab-delimited text.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.PlainText.Export/plugins.json
       - name: Playlists
         description: Reads and writes playlists.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Playlist
@@ -229,14 +233,18 @@ categories:
         description: Imports WinCatalog databases.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WinCatalog
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.WinCatalog/plugins.json
-      - name: Plain Text List Export
-        description: Exports the current list as aligned or tab-delimited text.
-        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export
-        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.PlainText.Export/plugins.json
+      - name: Markdown Catalog Export
+        description: Exports the catalog as a Markdown document.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Markdown.Export
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Markdown.Export/plugins.json
       - name: Microsoft Access List Export
         description: Exports the current list to a Microsoft Access database.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Access.Export
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Access.Export/plugins.json
+      - name: XML Catalog Export
+        description: Exports the catalog hierarchy or current list as XML.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Xml.Export
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Xml.Export/plugins.json
   - name: Feature plugins
     description: Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
     items:
