@@ -46,9 +46,13 @@ Open catalogs saved by other disk-cataloguing tools and import their contents. T
 - [DiskCatalogMaker](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskCatalogMaker) - Imports DiskCatalogMaker catalogs.
 - [Easy Disk Catalog Maker](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.EasyDiskCatalog) - Imports Easy Disk Catalog databases.
 - [GCstar](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.GCstar) - Imports GCstar collections.
+- [HTML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Html.Export) - Exports the catalog as a browsable HTML document.
 - [Katalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Katalog) - Imports Katalog collections.
 - [Librer](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Librer) - Imports Librer disk databases.
+- [Markdown Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Markdown.Export) - Exports the catalog as a Markdown document.
+- [Microsoft Access List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Access.Export) - Exports the current list to a Microsoft Access database.
 - [MyCatalogue](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.MyCatalogue) - Imports MyCatalogue databases.
+- [Plain Text List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export) - Exports the current list as aligned or tab-delimited text.
 - [Playlists](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Playlist) - Reads and writes playlists.
 - [Smart CD Catalog PRO](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.SmartCDCatalogPro) - Imports Smart CD Catalog PRO files.
 - [TAR Archive Index](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Tar) - Lists TAR archive contents.
@@ -56,6 +60,7 @@ Open catalogs saved by other disk-cataloguing tools and import their contents. T
 - [Virtual Volumes View](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Vvv) - Imports Virtual Volumes View exports.
 - [Where Is It?](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WhereIsIt) - Imports Where Is It? reports.
 - [WinCatalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WinCatalog) - Imports WinCatalog databases.
+- [XML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Xml.Export) - Exports the catalog hierarchy or current list as XML.
 
 
 ## Metadata plugins
