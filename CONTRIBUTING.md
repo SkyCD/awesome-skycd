@@ -73,7 +73,7 @@ Each proposed source is reviewed against all of the following. A catalog that pa
 
 4. Open a pull request using the template checklist. Include the publisher, the ownership evidence, the manifest URL, the public project page and the license.
 
-CI rejects a pull request when the YAML is malformed, a field is missing, empty or not a single line, a URL is not an absolute HTTPS URL, two items share a source URL, or two categories share a name. Every category needs a name and a description. CI renders the Pages templates and validates the generated catalog array on pull requests and merge groups. Publication starts after the merge queue lands the changes on main.
+CI rejects a pull request when the YAML is malformed, a field is missing, empty or not a single line, a URL is not an absolute HTTPS URL, two items share a source URL, or two categories share a name. Every category needs a name and a description. CI renders the Pages templates and validates the generated catalog array on pull requests. Publication starts when changes land on main.
 
 CI installs only the pinned YAML parser with lifecycle scripts disabled. It runs no package scripts and never executes plugin code.
 
@@ -81,7 +81,7 @@ Reviewers then verify identity, ownership, provenance and availability. Reviews 
 
 ## Rendering and publishing
 
-`README.md` is rendered from [`catalog.yaml`](catalog.yaml) by [`.github/scripts/render-readme.mjs`](.github/scripts/render-readme.mjs). After every merge, [`.github/workflows/render-catalog.yml`](.github/workflows/render-catalog.yml) regenerates it; when the committed copy is stale, CI opens a small bot pull request with the regenerated file, runs the required checks on it and adds it to the merge queue automatically. Contributors do not edit `README.md`, and pull requests that only change `README.md` are not validated.
+`README.md` is rendered from [`catalog.yaml`](catalog.yaml) by [`.github/scripts/render-readme.mjs`](.github/scripts/render-readme.mjs). After every merge, [`.github/workflows/render-catalog.yml`](.github/workflows/render-catalog.yml) regenerates it; when the committed copy is stale, CI opens or refreshes a bot pull request with the regenerated file, runs the required validation, and merges it automatically. Contributors should edit the catalog source instead of `README.md`.
 
 The same workflow renders `plugins.json` from [`templates/plugins.json.j2`](templates/plugins.json.j2), renders the HTML page from [`templates/index.html.j2`](templates/index.html.j2), renders the Markdown list with the same script, and publishes all three files to GitHub Pages.
 
