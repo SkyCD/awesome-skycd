@@ -201,6 +201,10 @@ categories:
         description: Imports MyCatalogue databases.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.MyCatalogue
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.MyCatalogue/plugins.json
+      - name: Plain Text List Export
+        description: Exports the current list as aligned or tab-delimited text.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.PlainText.Export/plugins.json
       - name: Playlists
         description: Reads and writes playlists.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Playlist
