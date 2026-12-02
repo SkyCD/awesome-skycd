@@ -233,6 +233,10 @@ categories:
         description: Exports the current list as aligned or tab-delimited text.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.PlainText.Export/plugins.json
+      - name: Microsoft Access List Export
+        description: Exports the current list to a Microsoft Access database.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Access.Export
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Access.Export/plugins.json
   - name: Feature plugins
     description: Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
     items:
