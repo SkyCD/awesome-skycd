@@ -272,6 +272,10 @@ categories:
         description: Captures images and video when motion is detected in cameras, files, or network streams.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.MotionDetector
         source_url: https://skycd.github.io/SkyCD.Plugin.Feature.MotionDetector/plugins.json
+      - name: Split Catalog
+        description: Splits the open catalog into numbered part catalogs.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Split
+        source_url: https://skycd.github.io/SkyCD.Plugin.Feature.Split/plugins.json
       - name: Translation
         description: Translates generated descriptions and selected values with a configurable translation provider.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Translation
