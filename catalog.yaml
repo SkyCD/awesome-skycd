@@ -249,6 +249,22 @@ categories:
         description: Exports the catalog hierarchy or current list as XML.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Xml.Export
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Xml.Export/plugins.json
+      - name: CSV Catalog and List Export
+        description: Exports the catalog hierarchy or the current list as CSV.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Csv.Export
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Csv.Export/plugins.json
+      - name: JSON Catalog Export
+        description: Exports the catalog in the SkyCD JSON format.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Json.Export
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Json.Export/plugins.json
+      - name: TOML Catalog Export
+        description: Exports the catalog in the SkyCD TOML format.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Toml.Export
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Toml.Export/plugins.json
+      - name: YAML Catalog Export
+        description: Exports the catalog in the SkyCD YAML format.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Yaml.Export
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Yaml.Export/plugins.json
   - name: Feature plugins
     description: Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
     items:
