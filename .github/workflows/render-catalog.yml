@@ -99,7 +99,7 @@ jobs:
             exit 0
           fi
 
-          : "${README_DEPLOY_KEY:?Configure the readme-publish environment's deploy key}"
+          : "${README_DEPLOY_KEY:?Configure README_DEPLOY_KEY in the readme-publish environment}"
           umask 077
           ssh_dir=$(mktemp -d)
           trap 'rm -rf "$ssh_dir"' EXIT
