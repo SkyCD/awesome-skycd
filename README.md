@@ -25,6 +25,7 @@ Generate file descriptions through a local agent or an OpenAI-compatible endpoin
 Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
 
 - [Motion Detector](https://github.com/SkyCD/SkyCD.Plugin.Feature.MotionDetector) - Captures images and video when motion is detected in cameras, files, or network streams.
+- [Translation](https://github.com/SkyCD/SkyCD.Plugin.Feature.Translation) - Translates generated descriptions and selected values with a configurable translation provider.
 - [Web Browser](https://github.com/SkyCD/SkyCD.Plugin.Feature.WebBrowser) - Opens a built-in web browser.
 
 
