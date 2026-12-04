@@ -41,12 +41,14 @@ Open catalogs saved by other disk-cataloguing tools and import their contents. T
 - [CdCat Hyper Catalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCat) - Imports CdCat catalogs.
 - [CDCollect](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCollect) - Opens and saves CDCollect catalogs.
 - [CDPlayer.ini](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDPlayer) - Imports CDPlayer.ini databases.
+- [CSV Catalog and List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Csv.Export) - Exports the catalog hierarchy or the current list as CSV.
 - [Disk Explorer Professional](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskExplorer) - Imports Disk Explorer catalogs and reports.
 - [DiskBase](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskBase) - Imports DiskBase catalogs.
 - [DiskCatalogMaker](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskCatalogMaker) - Imports DiskCatalogMaker catalogs.
 - [Easy Disk Catalog Maker](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.EasyDiskCatalog) - Imports Easy Disk Catalog databases.
 - [GCstar](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.GCstar) - Imports GCstar collections.
 - [HTML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Html.Export) - Exports the catalog as a browsable HTML document.
+- [JSON Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Json.Export) - Exports the catalog in the SkyCD JSON format.
 - [Katalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Katalog) - Imports Katalog collections.
 - [Librer](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Librer) - Imports Librer disk databases.
 - [Markdown Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Markdown.Export) - Exports the catalog as a Markdown document.
@@ -57,10 +59,12 @@ Open catalogs saved by other disk-cataloguing tools and import their contents. T
 - [Smart CD Catalog PRO](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.SmartCDCatalogPro) - Imports Smart CD Catalog PRO files.
 - [TAR Archive Index](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Tar) - Lists TAR archive contents.
 - [Tellico](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Tellico) - Imports Tellico collections.
+- [TOML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Toml.Export) - Exports the catalog in the SkyCD TOML format.
 - [Virtual Volumes View](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Vvv) - Imports Virtual Volumes View exports.
 - [Where Is It?](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WhereIsIt) - Imports Where Is It? reports.
 - [WinCatalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WinCatalog) - Imports WinCatalog databases.
 - [XML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Xml.Export) - Exports the catalog hierarchy or current list as XML.
+- [YAML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Yaml.Export) - Exports the catalog in the SkyCD YAML format.
 
 
 ## Metadata plugins
