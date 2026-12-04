@@ -272,6 +272,10 @@ categories:
         description: Captures images and video when motion is detected in cameras, files, or network streams.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.MotionDetector
         source_url: https://skycd.github.io/SkyCD.Plugin.Feature.MotionDetector/plugins.json
+      - name: Translation
+        description: Translates generated descriptions and selected values with a configurable translation provider.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Translation
+        source_url: https://skycd.github.io/SkyCD.Plugin.Feature.Translation/plugins.json
       - name: Web Browser
         description: Opens a built-in web browser.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.WebBrowser
