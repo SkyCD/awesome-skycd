@@ -81,7 +81,7 @@ Reviewers then verify identity, ownership, provenance and availability. Reviews 
 
 ## Rendering and publishing
 
-`README.md` is rendered from [`catalog.yaml`](catalog.yaml) by [`.github/scripts/render-readme.mjs`](.github/scripts/render-readme.mjs). After every merge, [`.github/workflows/render-catalog.yml`](.github/workflows/render-catalog.yml) regenerates it; when the committed copy is stale, CI opens or refreshes a bot pull request with the regenerated file, runs the required validation, and merges it automatically. Contributors should edit the catalog source instead of `README.md`.
+`README.md` is rendered from [`catalog.yaml`](catalog.yaml) by [`.github/scripts/render-readme.mjs`](.github/scripts/render-readme.mjs). After every merge, [`.github/workflows/render-catalog.yml`](.github/workflows/render-catalog.yml) regenerates it; when the committed copy is stale, CI commits the regenerated file directly to main. Contributors should edit the catalog source instead of `README.md`.
 
 The same workflow renders `plugins.json` from [`templates/plugins.json.j2`](templates/plugins.json.j2), renders the HTML page from [`templates/index.html.j2`](templates/index.html.j2), renders the Markdown list with the same script, and publishes all three files to GitHub Pages.
 
