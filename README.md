@@ -93,6 +93,7 @@ Surface the details stored inside your files, such as tags, titles, authors, dur
 - [Markdown Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Markdown) - Reads front matter, document structure and text previews.
 - [Microsoft Office Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Office) - Reads Office document details.
 - [Microsoft Works Document Metadata and Preview](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Works) - Reads Works documents and shows text.
+- [MIME Type Detection](https://github.com/SkyCD/SkyCD.Plugin.Metadata.MimeTypeDetect) - Identifies specific media types from file signatures before other metadata plugins run.
 - [MusicBrainz Music Lookup](https://github.com/SkyCD/SkyCD.Plugin.Metadata.MusicBrainz) - Matches scanned audio files against MusicBrainz recordings.
 - [Open Library Book Lookup](https://github.com/SkyCD/SkyCD.Plugin.Metadata.OpenLibrary) - Matches scanned ebooks and comics against Open Library works.
 - [OpenOffice Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.OpenOffice) - Reads OpenDocument and OpenOffice details.
