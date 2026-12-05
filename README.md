@@ -97,6 +97,7 @@ Surface the details stored inside your files, such as tags, titles, authors, dur
 - [MusicBrainz Music Lookup](https://github.com/SkyCD/SkyCD.Plugin.Metadata.MusicBrainz) - Matches scanned audio files against MusicBrainz recordings.
 - [Open Library Book Lookup](https://github.com/SkyCD/SkyCD.Plugin.Metadata.OpenLibrary) - Matches scanned ebooks and comics against Open Library works.
 - [OpenOffice Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.OpenOffice) - Reads OpenDocument and OpenOffice details.
+- [OpenSubtitles Video Lookup](https://github.com/SkyCD/SkyCD.Plugin.Metadata.OpenSubtitles) - Identifies videos by their OpenSubtitles release hash.
 - [P2P File Hashes](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Hash) - Computes eD2k, TTH and SHA-256 hashes.
 - [PDF Document Metadata and First-Page Previews](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Pdf) - Reads PDF details and renders first-page previews.
 - [Plain Text Previews and Searchable Excerpts](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Text) - Indexes text excerpts and shows a preview.
