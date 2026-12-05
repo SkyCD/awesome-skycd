@@ -102,6 +102,10 @@ categories:
         description: Reads OpenDocument and OpenOffice details.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.OpenOffice
         source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.OpenOffice/plugins.json
+      - name: OpenSubtitles Video Lookup
+        description: Identifies videos by their OpenSubtitles release hash.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.OpenSubtitles
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.OpenSubtitles/plugins.json
       - name: PDF Document Metadata and First-Page Previews
         description: Reads PDF details and renders first-page previews.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Pdf
