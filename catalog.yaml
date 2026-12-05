@@ -86,6 +86,10 @@ categories:
         description: Reads Works documents and shows text.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Works
         source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Works/plugins.json
+      - name: MIME Type Detection
+        description: Identifies specific media types from file signatures before other metadata plugins run.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.MimeTypeDetect
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.MimeTypeDetect/plugins.json
       - name: MusicBrainz Music Lookup
         description: Matches scanned audio files against MusicBrainz recordings.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.MusicBrainz
