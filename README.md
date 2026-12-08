@@ -57,6 +57,7 @@ Open catalogs saved by other disk-cataloguing tools and import their contents. T
 - [Markdown Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Markdown.Export) - Exports the catalog as a Markdown document.
 - [Microsoft Access List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Access.Export) - Exports the current list to a Microsoft Access database.
 - [MyCatalogue](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.MyCatalogue) - Imports MyCatalogue databases.
+- [Native SkyCD Format](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.NativeSkyCD) - Opens ASCD 1.0 and 2.0 catalogs and saves in 2.0.
 - [Plain Text List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export) - Exports the current list as aligned or tab-delimited text.
 - [Playlists](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Playlist) - Reads and writes playlists.
 - [Smart CD Catalog PRO](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.SmartCDCatalogPro) - Imports Smart CD Catalog PRO files.
