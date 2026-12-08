@@ -24,6 +24,7 @@ Generate file descriptions through a local agent or an OpenAI-compatible endpoin
 
 Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
 
+- [Locations](https://github.com/SkyCD/SkyCD.Plugin.Feature.Locations) - Manages storage locations and adds the location column and search field to catalogs.
 - [Motion Detector](https://github.com/SkyCD/SkyCD.Plugin.Feature.MotionDetector) - Captures images and video when motion is detected in cameras, files, or network streams.
 - [Split Catalog](https://github.com/SkyCD/SkyCD.Plugin.Feature.Split) - Splits the open catalog into numbered part catalogs.
 - [Translation](https://github.com/SkyCD/SkyCD.Plugin.Feature.Translation) - Translates generated descriptions and selected values with a configurable translation provider.
