@@ -221,6 +221,10 @@ categories:
         description: Opens ASCD 1.0 and 2.0 catalogs and saves in 2.0.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.NativeSkyCD
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.NativeSkyCD/plugins.json
+      - name: Legacy SkyCD Formats
+        description: Opens and saves legacy SkyCD text and VB6 binary SCD catalogs.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.LegacySkyCD
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.LegacySkyCD/plugins.json
       - name: Plain Text List Export
         description: Exports the current list as aligned or tab-delimited text.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export
