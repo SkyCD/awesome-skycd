@@ -308,6 +308,13 @@ categories:
         description: Opens a built-in web browser.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.WebBrowser
         source_url: https://skycd.github.io/SkyCD.Plugin.Feature.WebBrowser/plugins.json
+  - name: Internet source plugins
+    description: Connect to online accounts and import their contents into SkyCD catalogs.
+    items:
+      - name: MAGIX Internet Source
+        description: Imports registered MAGIX products, serial numbers, installers, and manuals.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.InternetSource.Magix
+        source_url: https://skycd.github.io/SkyCD.Plugin.InternetSource.Magix/plugins.json
   - name: AI plugins
     description: Generate file descriptions or filter files during scans using AI.
     items:
