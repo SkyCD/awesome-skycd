@@ -8,6 +8,7 @@ SkyCD plugins are distributed by their publishers as NuGet feeds described by a 
 - [AI plugins](#ai-plugins)
 - [Feature plugins](#feature-plugins)
 - [File format plugins](#file-format-plugins)
+- [Internet source plugins](#internet-source-plugins)
 - [Metadata plugins](#metadata-plugins)
 - [Sample plugins](#sample-plugins)
 
@@ -70,6 +71,13 @@ Open catalogs saved by other disk-cataloguing tools and import their contents. T
 - [WinCatalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WinCatalog) - Imports WinCatalog databases.
 - [XML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Xml.Export) - Exports the catalog hierarchy or current list as XML.
 - [YAML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Yaml.Export) - Exports the catalog in the SkyCD YAML format.
+
+
+## Internet source plugins
+
+Connect to online accounts and import their contents into SkyCD catalogs.
+
+- [MAGIX Internet Source](https://github.com/SkyCD/SkyCD.Plugin.InternetSource.Magix) - Imports registered MAGIX products, serial numbers, installers, and manuals.
 
 
 ## Metadata plugins
