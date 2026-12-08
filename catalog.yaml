@@ -284,6 +284,10 @@ categories:
   - name: Feature plugins
     description: Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
     items:
+      - name: Locations
+        description: Manages storage locations and adds the location column and search field to catalogs.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Locations
+        source_url: https://skycd.github.io/SkyCD.Plugin.Feature.Locations/plugins.json
       - name: Motion Detector
         description: Captures images and video when motion is detected in cameras, files, or network streams.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.MotionDetector
