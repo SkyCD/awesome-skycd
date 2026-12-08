@@ -315,6 +315,10 @@ categories:
         description: Imports registered MAGIX products, serial numbers, installers, and manuals.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.InternetSource.Magix
         source_url: https://skycd.github.io/SkyCD.Plugin.InternetSource.Magix/plugins.json
+      - name: Purchase Inbox
+        description: Imports software orders, invoices, and purchase links from selected IMAP folders.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.PurchaseInbox
+        source_url: https://skycd.github.io/SkyCD.Plugin.Feature.PurchaseInbox/plugins.json
   - name: AI plugins
     description: Generate file descriptions or filter files during scans using AI.
     items:
