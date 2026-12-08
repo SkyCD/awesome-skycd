@@ -55,6 +55,7 @@ Open catalogs saved by other disk-cataloguing tools and import their contents. T
 - [HTML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Html.Export) - Exports the catalog as a browsable HTML document.
 - [JSON Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Json.Export) - Exports the catalog in the SkyCD JSON format.
 - [Katalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Katalog) - Imports Katalog collections.
+- [Legacy SkyCD Formats](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.LegacySkyCD) - Opens and saves legacy SkyCD text and VB6 binary SCD catalogs.
 - [Librer](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Librer) - Imports Librer disk databases.
 - [Markdown Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Markdown.Export) - Exports the catalog as a Markdown document.
 - [Microsoft Access List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Access.Export) - Exports the current list to a Microsoft Access database.
