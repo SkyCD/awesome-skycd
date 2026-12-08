@@ -233,6 +233,10 @@ categories:
         description: Reads and writes playlists.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Playlist
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Playlist/plugins.json
+      - name: SkyCD Compressed Text Format
+        description: Opens and saves compressed SkyCD text catalogs (.cscd).
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CompressedTextSkyCD
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.CompressedTextSkyCD/plugins.json
       - name: Smart CD Catalog PRO
         description: Imports Smart CD Catalog PRO files.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.SmartCDCatalogPro
