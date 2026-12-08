@@ -89,6 +89,8 @@ Surface the details stored inside your files, such as tags, titles, authors, dur
 
 - [3D Model Metadata and Preview](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Models3D) - Shows 3D model details and a thumbnail.
 - [AbiWord Document Metadata and Preview](https://github.com/SkyCD/SkyCD.Plugin.Metadata.AbiWord) - Reads AbiWord files without AbiWord installed.
+- [AniDB Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.AniDb) - Looks anime entries up on AniDB and returns type, episodes, runtime, studio, staff and synopsis facts to description generators.
+- [Anime News Network Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.AnimeNewsNetwork) - Looks anime entries up on the Anime News Network encyclopedia and returns type, episodes, runtime, studio, staff and synopsis facts to description generators.
 - [Apple iWork Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.IWork) - Reads Pages, Numbers and Keynote details.
 - [Archive Contents](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Archives) - Lists what is inside archives.
 - [Audio Tags, Cover Art and Audio CDs](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Audio) - Reads audio tags, cover art and CD details.
@@ -103,6 +105,7 @@ Surface the details stored inside your files, such as tags, titles, authors, dur
 - [Game Engine Project and Asset Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.GameDev) - Reads game project and asset details.
 - [HTML Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Html) - Reads page titles, metadata and text previews.
 - [Image Preview and Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Image) - Shows dimensions, tags and previews.
+- [IMDb Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Imdb) - Looks media entries up on IMDb and returns title, genre, year, runtime, cast and rating facts to description generators.
 - [Jupyter Notebook Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Notebook) - Reads notebook details without running code.
 - [Markdown Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Markdown) - Reads front matter, document structure and text previews.
 - [Microsoft Office Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Office) - Reads Office document details.
@@ -120,6 +123,7 @@ Surface the details stored inside your files, such as tags, titles, authors, dur
 - [Video Metadata and Poster Frames](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Video) - Reads video details and poster frames.
 - [Video Project Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.VideoProjects) - Reads Premiere, After Effects and Resolve projects.
 - [Volume Serial Number](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Volume) - Records disk volume serial numbers.
+- [Wikipedia Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Wikipedia) - Looks media entries up on Wikipedia through its public JSON APIs and returns title, summary and image facts to description generators.
 - [WordPerfect Document Metadata and Preview](https://github.com/SkyCD/SkyCD.Plugin.Metadata.WordPerfect) - Reads WordPerfect documents and shows text.
 - [XMP Sidecar Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Xmp) - Reads keywords and ratings from XMP files.
 

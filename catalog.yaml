@@ -106,6 +106,22 @@ categories:
         description: Identifies videos by their OpenSubtitles release hash.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.OpenSubtitles
         source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.OpenSubtitles/plugins.json
+      - name: AniDB Metadata
+        description: Looks anime entries up on AniDB and returns type, episodes, runtime, studio, staff and synopsis facts to description generators.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.AniDb
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.AniDb/plugins.json
+      - name: Anime News Network Metadata
+        description: Looks anime entries up on the Anime News Network encyclopedia and returns type, episodes, runtime, studio, staff and synopsis facts to description generators.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.AnimeNewsNetwork
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.AnimeNewsNetwork/plugins.json
+      - name: IMDb Metadata
+        description: Looks media entries up on IMDb and returns title, genre, year, runtime, cast and rating facts to description generators.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Imdb
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Imdb/plugins.json
+      - name: Wikipedia Metadata
+        description: Looks media entries up on Wikipedia through its public JSON APIs and returns title, summary and image facts to description generators.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Wikipedia
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Wikipedia/plugins.json
       - name: PDF Document Metadata and First-Page Previews
         description: Reads PDF details and renders first-page previews.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Pdf
