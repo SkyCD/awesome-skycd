@@ -217,6 +217,10 @@ categories:
         description: Imports MyCatalogue databases.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.MyCatalogue
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.MyCatalogue/plugins.json
+      - name: Native SkyCD Format
+        description: Opens ASCD 1.0 and 2.0 catalogs and saves in 2.0.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.NativeSkyCD
+        source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.NativeSkyCD/plugins.json
       - name: Plain Text List Export
         description: Exports the current list as aligned or tab-delimited text.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export
