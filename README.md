@@ -78,10 +78,11 @@ Open catalogs saved by other disk-cataloguing tools and import their contents. T
 
 ## Internet source plugins
 
-Connect to online accounts and import their contents into SkyCD catalogs.
+Connect to online accounts and remote storage to import their contents into SkyCD catalogs.
 
 - [MAGIX Internet Source](https://github.com/SkyCD/SkyCD.Plugin.InternetSource.Magix) - Imports registered MAGIX products, serial numbers, installers, and manuals.
 - [Purchase Inbox](https://github.com/SkyCD/SkyCD.Plugin.Feature.PurchaseInbox) - Imports software orders, invoices, and purchase links from selected IMAP folders.
+- [WebDAV Internet Source](https://github.com/SkyCD/SkyCD.Plugin.InternetSource.WebDav) - Browse and catalog files on WebDAV and secure WebDAV servers.
 
 
 ## Metadata plugins
