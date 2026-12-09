@@ -309,6 +309,13 @@ categories:
         description: Exports the catalog in the SkyCD YAML format.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Yaml.Export
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Yaml.Export/plugins.json
+  - name: Internet source plugins
+    description: Connect SkyCD to remote storage so its files can be browsed and cataloged.
+    items:
+      - name: WebDAV Internet Source
+        description: Browse and catalog files on WebDAV and secure WebDAV servers.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.InternetSource.WebDav
+        source_url: https://skycd.github.io/SkyCD.Plugin.InternetSource.WebDav/plugins.json
   - name: Feature plugins
     description: Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
     items:
