@@ -347,8 +347,8 @@ categories:
         description: Browse and catalog files on WebDAV and secure WebDAV servers.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.InternetSource.WebDav
         source_url: https://skycd.github.io/SkyCD.Plugin.InternetSource.WebDav/plugins.json
-  - name: AI plugins
-    description: Generate file descriptions or filter files during scans using AI.
+  - name: AI Providers and Tools
+    description: Connect AI providers and use configured models to generate file descriptions or filter files during scans.
     items:
       - name: ACP AI Provider
         description: Connects a configured Agent Client Protocol agent to AI media descriptions, translation, and content filtering.
