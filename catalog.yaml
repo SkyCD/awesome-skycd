@@ -162,6 +162,10 @@ categories:
         description: Reads keywords and ratings from XMP files.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Xmp
         source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Xmp/plugins.json
+      - name: AI Media Descriptions
+        description: Generates media descriptions using a configured SkyCD AI service.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Ai/plugins.json
   - name: File format plugins
     description: Open catalogs saved by other disk-cataloguing tools and import their contents. The same plugins read and write playlists, so an existing collection can move in and, where supported, be saved in the format another program expects.
     items:
@@ -347,8 +351,8 @@ categories:
         description: Browse and catalog files on WebDAV and secure WebDAV servers.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.InternetSource.WebDav
         source_url: https://skycd.github.io/SkyCD.Plugin.InternetSource.WebDav/plugins.json
-  - name: AI Providers and Tools
-    description: Connect AI providers and use configured models to generate file descriptions.
+  - name: AI Providers
+    description: Connect AI services and make their configured models available to SkyCD plugins.
     items:
       - name: ACP AI Provider
         description: Connects a configured Agent Client Protocol agent to AI media descriptions, translation, and content filtering.
@@ -358,10 +362,6 @@ categories:
         description: Connects an OpenAI-compatible endpoint to AI media descriptions, translation, and content filtering.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Ai.OpenAiCompatible
         source_url: https://skycd.github.io/SkyCD.Plugin.Ai.OpenAiCompatible/plugins.json
-      - name: AI Media Descriptions
-        description: Generates media descriptions using a configured SkyCD AI service.
-        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai
-        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Ai/plugins.json
   - name: Filtering plugins
     description: Apply rules to decide which files to include in a catalog during scans.
     items:
