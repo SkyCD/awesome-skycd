@@ -142,6 +142,10 @@ categories:
         description: Reads RTF properties and previews the leading text.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Rtf
         source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Rtf/plugins.json
+      - name: NFO Sidecar Metadata
+        description: Reads IMDb, AniDB, and Anime News Network IDs from XML video sidecars.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Nfo
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Nfo/plugins.json
       - name: Video Metadata and Poster Frames
         description: Reads video details and poster frames.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Video
