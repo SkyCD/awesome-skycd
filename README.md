@@ -19,6 +19,7 @@ Generate file descriptions or filter files during scans using AI.
 
 - [ACP AI Provider](https://github.com/SkyCD/SkyCD.Plugin.Ai.Acp) - Connects a configured Agent Client Protocol agent to AI media descriptions, translation, and content filtering.
 - [AI Content Filter](https://github.com/SkyCD/SkyCD.Plugin.Filter.AiContent) - Excludes files during scans based on a prompt evaluated by the selected AI backend.
+- [AI Media Descriptions](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai) - Generates media descriptions using a configured SkyCD AI service.
 - [OpenAI-Compatible AI](https://github.com/SkyCD/SkyCD.Plugin.Ai.OpenAiCompatible) - Connects an OpenAI-compatible endpoint to AI media descriptions, translation, and content filtering.
 
 
