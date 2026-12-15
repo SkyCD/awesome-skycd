@@ -369,13 +369,25 @@ categories:
         description: Excludes files during scans based on a prompt evaluated by the selected AI backend.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Filter.AiContent
         source_url: https://skycd.github.io/SkyCD.Plugin.Filter.AiContent/plugins.json
-  - name: Auto Translators
+  - name: Automatic translation plugins
     description: Provide automatic translation methods that SkyCD plugins can use.
     items:
       - name: AI Translation
         description: Translates text using configured AI thinking models.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.AutoTranslation.AI
         source_url: https://skycd.github.io/SkyCD.Plugin.AutoTranslation.AI/plugins.json
+      - name: DeepL
+        description: Provides automatic translation through DeepL.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.AutoTranslation.DeepL
+        source_url: https://skycd.github.io/SkyCD.Plugin.AutoTranslation.DeepL/plugins.json
+      - name: Google Translate
+        description: Provides automatic translation through Google Translate.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.AutoTranslation.Google
+        source_url: https://skycd.github.io/SkyCD.Plugin.AutoTranslation.Google/plugins.json
+      - name: Microsoft Translator
+        description: Provides automatic translation through Microsoft Translator.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.AutoTranslation.Microsoft
+        source_url: https://skycd.github.io/SkyCD.Plugin.AutoTranslation.Microsoft/plugins.json
   - name: Sample plugins
     description: Small reference plugins that show how the plugin API and interface contracts fit together, including an options page, a menu command and a blocking dialog. Read them before writing your own plugin, or copy one as a starting point.
     items:
