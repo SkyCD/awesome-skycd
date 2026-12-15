@@ -358,10 +358,10 @@ categories:
         description: Generates file descriptions through a locally installed Agent Client Protocol agent.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Ai.Description
         source_url: https://skycd.github.io/SkyCD.Plugin.Ai.Description/plugins.json
-      - name: OpenAI-Compatible Description Provider
-        description: Generates file descriptions through a configured OpenAI-compatible endpoint.
-        project_url: https://github.com/SkyCD/SkyCD.Plugin.Ai.Provider
-        source_url: https://skycd.github.io/SkyCD.Plugin.Ai.Provider/plugins.json
+      - name: OpenAI-Compatible AI
+        description: Connects an OpenAI-compatible endpoint to AI media descriptions, translation, and content filtering.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Ai.OpenAiCompatible
+        source_url: https://skycd.github.io/SkyCD.Plugin.Ai.OpenAiCompatible/plugins.json
       - name: AI Content Filter
         description: Excludes files during scans based on a prompt evaluated by the selected AI backend.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Filter.AiContent
