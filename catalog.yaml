@@ -348,7 +348,7 @@ categories:
         project_url: https://github.com/SkyCD/SkyCD.Plugin.InternetSource.WebDav
         source_url: https://skycd.github.io/SkyCD.Plugin.InternetSource.WebDav/plugins.json
   - name: AI Providers and Tools
-    description: Connect AI providers and use configured models to generate file descriptions or filter files during scans.
+    description: Connect AI providers and use configured models to generate file descriptions.
     items:
       - name: ACP AI Provider
         description: Connects a configured Agent Client Protocol agent to AI media descriptions, translation, and content filtering.
@@ -362,6 +362,9 @@ categories:
         description: Generates media descriptions using a configured SkyCD AI service.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai
         source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Ai/plugins.json
+  - name: Filtering plugins
+    description: Apply rules to decide which files to include in a catalog during scans.
+    items:
       - name: AI Content Filter
         description: Excludes files during scans based on a prompt evaluated by the selected AI backend.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Filter.AiContent
