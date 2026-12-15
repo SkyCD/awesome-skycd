@@ -162,6 +162,10 @@ categories:
         description: Reads keywords and ratings from XMP files.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Xmp
         source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Xmp/plugins.json
+      - name: AI Media Descriptions
+        description: Generates media descriptions using a configured SkyCD AI service.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Ai/plugins.json
   - name: File format plugins
     description: Open catalogs saved by other disk-cataloguing tools and import their contents. The same plugins read and write playlists, so an existing collection can move in and, where supported, be saved in the format another program expects.
     items:
@@ -328,10 +332,6 @@ categories:
         description: Splits the open catalog into numbered part catalogs.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Split
         source_url: https://skycd.github.io/SkyCD.Plugin.Feature.Split/plugins.json
-      - name: Translation
-        description: Translates generated descriptions and selected values with a configurable translation provider.
-        project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Translation
-        source_url: https://skycd.github.io/SkyCD.Plugin.Feature.Translation/plugins.json
       - name: Web Browser
         description: Opens a built-in web browser.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.WebBrowser
@@ -351,8 +351,8 @@ categories:
         description: Browse and catalog files on WebDAV and secure WebDAV servers.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.InternetSource.WebDav
         source_url: https://skycd.github.io/SkyCD.Plugin.InternetSource.WebDav/plugins.json
-  - name: AI plugins
-    description: Generate file descriptions or filter files during scans using AI.
+  - name: AI Providers
+    description: Connect AI services and make their configured models available to SkyCD plugins.
     items:
       - name: ACP AI Provider
         description: Connects a configured Agent Client Protocol agent to AI media descriptions, translation, and content filtering.
@@ -362,14 +362,20 @@ categories:
         description: Connects an OpenAI-compatible endpoint to AI media descriptions, translation, and content filtering.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Ai.OpenAiCompatible
         source_url: https://skycd.github.io/SkyCD.Plugin.Ai.OpenAiCompatible/plugins.json
-      - name: AI Media Descriptions
-        description: Generates media descriptions using a configured SkyCD AI service.
-        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai
-        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Ai/plugins.json
+  - name: Filtering plugins
+    description: Apply rules to decide which files to include in a catalog during scans.
+    items:
       - name: AI Content Filter
         description: Excludes files during scans based on a prompt evaluated by the selected AI backend.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Filter.AiContent
         source_url: https://skycd.github.io/SkyCD.Plugin.Filter.AiContent/plugins.json
+  - name: Auto Translators
+    description: Provide automatic translation methods that SkyCD plugins can use.
+    items:
+      - name: AI Translation
+        description: Translates text using configured AI thinking models.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.AutoTranslation.AI
+        source_url: https://skycd.github.io/SkyCD.Plugin.AutoTranslation.AI/plugins.json
   - name: Sample plugins
     description: Small reference plugins that show how the plugin API and interface contracts fit together, including an options page, a menu command and a blocking dialog. Read them before writing your own plugin, or copy one as a starting point.
     items:
