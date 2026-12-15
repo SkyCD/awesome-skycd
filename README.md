@@ -5,22 +5,29 @@ SkyCD plugins are distributed by their publishers as NuGet feeds described by a 
 
 ## Contents
 
-- [AI plugins](#ai-plugins)
+- [AI Providers](#ai-providers)
+- [Auto Translators](#auto-translators)
 - [Feature plugins](#feature-plugins)
 - [File format plugins](#file-format-plugins)
+- [Filtering plugins](#filtering-plugins)
 - [Internet source plugins](#internet-source-plugins)
 - [Metadata plugins](#metadata-plugins)
 - [Sample plugins](#sample-plugins)
 
 
-## AI plugins
+## AI Providers
 
-Generate file descriptions or filter files during scans using AI.
+Connect AI services and make their configured models available to SkyCD plugins.
 
 - [ACP AI Provider](https://github.com/SkyCD/SkyCD.Plugin.Ai.Acp) - Connects a configured Agent Client Protocol agent to AI media descriptions, translation, and content filtering.
-- [AI Content Filter](https://github.com/SkyCD/SkyCD.Plugin.Filter.AiContent) - Excludes files during scans based on a prompt evaluated by the selected AI backend.
-- [AI Media Descriptions](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai) - Generates media descriptions using a configured SkyCD AI service.
 - [OpenAI-Compatible AI](https://github.com/SkyCD/SkyCD.Plugin.Ai.OpenAiCompatible) - Connects an OpenAI-compatible endpoint to AI media descriptions, translation, and content filtering.
+
+
+## Auto Translators
+
+Provide automatic translation methods that SkyCD plugins can use.
+
+- [AI Translation](https://github.com/SkyCD/SkyCD.Plugin.AutoTranslation.AI) - Translates text using configured AI thinking models.
 
 
 ## Feature plugins
@@ -31,7 +38,6 @@ Small additions that make the app more pleasant to live in, like a built-in web 
 - [Motion Detector](https://github.com/SkyCD/SkyCD.Plugin.Feature.MotionDetector) - Captures images and video when motion is detected in cameras, files, or network streams.
 - [Software License Inventory](https://github.com/SkyCD/SkyCD.Plugin.Feature.LicenseInventory) - Imports, lists, and exports software license and subscription records.
 - [Split Catalog](https://github.com/SkyCD/SkyCD.Plugin.Feature.Split) - Splits the open catalog into numbered part catalogs.
-- [Translation](https://github.com/SkyCD/SkyCD.Plugin.Feature.Translation) - Translates generated descriptions and selected values with a configurable translation provider.
 - [Web Browser](https://github.com/SkyCD/SkyCD.Plugin.Feature.WebBrowser) - Opens a built-in web browser.
 
 
@@ -77,6 +83,13 @@ Open catalogs saved by other disk-cataloguing tools and import their contents. T
 - [YAML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Yaml.Export) - Exports the catalog in the SkyCD YAML format.
 
 
+## Filtering plugins
+
+Apply rules to decide which files to include in a catalog during scans.
+
+- [AI Content Filter](https://github.com/SkyCD/SkyCD.Plugin.Filter.AiContent) - Excludes files during scans based on a prompt evaluated by the selected AI backend.
+
+
 ## Internet source plugins
 
 Connect to online accounts and remote storage to import their contents into SkyCD catalogs.
@@ -92,6 +105,7 @@ Surface the details stored inside your files, such as tags, titles, authors, dur
 
 - [3D Model Metadata and Preview](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Models3D) - Shows 3D model details and a thumbnail.
 - [AbiWord Document Metadata and Preview](https://github.com/SkyCD/SkyCD.Plugin.Metadata.AbiWord) - Reads AbiWord files without AbiWord installed.
+- [AI Media Descriptions](https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai) - Generates media descriptions using a configured SkyCD AI service.
 - [AniDB Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.AniDb) - Looks anime entries up on AniDB and returns type, episodes, runtime, studio, staff and synopsis facts to description generators.
 - [Anime News Network Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.AnimeNewsNetwork) - Looks anime entries up on the Anime News Network encyclopedia and returns type, episodes, runtime, studio, staff and synopsis facts to description generators.
 - [Apple iWork Document Metadata](https://github.com/SkyCD/SkyCD.Plugin.Metadata.IWork) - Reads Pages, Numbers and Keynote details.
