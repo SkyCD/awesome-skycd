@@ -362,6 +362,10 @@ categories:
         description: Connects an OpenAI-compatible endpoint to AI media descriptions, translation, and content filtering.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Ai.OpenAiCompatible
         source_url: https://skycd.github.io/SkyCD.Plugin.Ai.OpenAiCompatible/plugins.json
+      - name: AI Media Descriptions
+        description: Generates media descriptions using a configured SkyCD AI service.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai
+        source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Ai/plugins.json
       - name: AI Content Filter
         description: Excludes files during scans based on a prompt evaluated by the selected AI backend.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Filter.AiContent
