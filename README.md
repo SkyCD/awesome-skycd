@@ -17,7 +17,7 @@ SkyCD plugins are distributed by their publishers as NuGet feeds described by a 
 
 Generate file descriptions or filter files during scans using AI.
 
-- [Agent Description Generation](https://github.com/SkyCD/SkyCD.Plugin.Ai.Description) - Generates file descriptions through a locally installed Agent Client Protocol agent.
+- [ACP AI Provider](https://github.com/SkyCD/SkyCD.Plugin.Ai.Acp) - Connects a configured Agent Client Protocol agent to AI media descriptions, translation, and content filtering.
 - [AI Content Filter](https://github.com/SkyCD/SkyCD.Plugin.Filter.AiContent) - Excludes files during scans based on a prompt evaluated by the selected AI backend.
 - [OpenAI-Compatible AI](https://github.com/SkyCD/SkyCD.Plugin.Ai.OpenAiCompatible) - Connects an OpenAI-compatible endpoint to AI media descriptions, translation, and content filtering.
 
