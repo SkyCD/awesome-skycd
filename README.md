@@ -6,7 +6,7 @@ SkyCD plugins are distributed by their publishers as NuGet feeds described by a 
 ## Contents
 
 - [AI Providers](#ai-providers)
-- [Auto Translators](#auto-translators)
+- [Automatic translation plugins](#automatic-translation-plugins)
 - [Feature plugins](#feature-plugins)
 - [File format plugins](#file-format-plugins)
 - [Filtering plugins](#filtering-plugins)
@@ -23,11 +23,14 @@ Connect AI services and make their configured models available to SkyCD plugins.
 - [OpenAI-Compatible AI](https://github.com/SkyCD/SkyCD.Plugin.Ai.OpenAiCompatible) - Connects an OpenAI-compatible endpoint to AI media descriptions, translation, and content filtering.
 
 
-## Auto Translators
+## Automatic translation plugins
 
 Provide automatic translation methods that SkyCD plugins can use.
 
 - [AI Translation](https://github.com/SkyCD/SkyCD.Plugin.AutoTranslation.AI) - Translates text using configured AI thinking models.
+- [DeepL](https://github.com/SkyCD/SkyCD.Plugin.AutoTranslation.DeepL) - Provides automatic translation through DeepL.
+- [Google Translate](https://github.com/SkyCD/SkyCD.Plugin.AutoTranslation.Google) - Provides automatic translation through Google Translate.
+- [Microsoft Translator](https://github.com/SkyCD/SkyCD.Plugin.AutoTranslation.Microsoft) - Provides automatic translation through Microsoft Translator.
 
 
 ## Feature plugins
