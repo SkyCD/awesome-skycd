@@ -41,6 +41,7 @@ Small additions that make the app more pleasant to live in, like a built-in web 
 - [GenDesc](https://github.com/SkyCD/SkyCD.Plugin.Feature.GenDesc) - Generates NFO files and formatted descriptions from editable catalog templates.
 - [Loans](https://github.com/SkyCD/SkyCD.Plugin.Feature.Loans) - Tracks catalog loans and borrowers and imports and exports vCard contacts.
 - [Locations](https://github.com/SkyCD/SkyCD.Plugin.Feature.Locations) - Manages storage locations and adds the location column and search field to catalogs.
+- [MCP Server](https://github.com/SkyCD/SkyCD.Plugin.Feature.MCP) - Exposes selected SkyCD commands to Model Context Protocol clients through a local server.
 - [Motion Detector](https://github.com/SkyCD/SkyCD.Plugin.Feature.MotionDetector) - Captures images and video when motion is detected in cameras, files, or network streams.
 - [Software License Inventory](https://github.com/SkyCD/SkyCD.Plugin.Feature.LicenseInventory) - Imports, lists, and exports software license and subscription records.
 - [Split Catalog](https://github.com/SkyCD/SkyCD.Plugin.Feature.Split) - Splits the open catalog into numbered part catalogs.
