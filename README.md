@@ -37,6 +37,7 @@ Provide automatic translation methods that SkyCD plugins can use.
 
 Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
 
+- [Advanced Search](https://github.com/SkyCD/SkyCD.Plugin.Feature.AdvancedSearch) - Filters the catalog and reveals matches in the Contents view from a live search window.
 - [GenDesc](https://github.com/SkyCD/SkyCD.Plugin.Feature.GenDesc) - Generates NFO files and formatted descriptions from editable catalog templates.
 - [Loans](https://github.com/SkyCD/SkyCD.Plugin.Feature.Loans) - Tracks catalog loans and borrowers and imports and exports vCard contacts.
 - [Locations](https://github.com/SkyCD/SkyCD.Plugin.Feature.Locations) - Manages storage locations and adds the location column and search field to catalogs.
