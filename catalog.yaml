@@ -250,7 +250,7 @@ categories:
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.LegacySkyCD
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.LegacySkyCD/plugins.json
       - name: Plain Text List Export
-        description: Exports the current list as aligned or tab-delimited text.
+        description: Exports your whole catalog as aligned or tab-delimited text.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.PlainText.Export/plugins.json
       - name: Playlists
@@ -294,15 +294,15 @@ categories:
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Markdown.Export
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Markdown.Export/plugins.json
       - name: Microsoft Access List Export
-        description: Exports the current list to a Microsoft Access database.
+        description: Exports your whole catalog to a Microsoft Access database.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Access.Export
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Access.Export/plugins.json
       - name: XML Catalog Export
-        description: Exports the catalog hierarchy or current list as XML.
+        description: Exports your whole catalog as hierarchical or flat-list XML.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Xml.Export
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Xml.Export/plugins.json
       - name: CSV Catalog and List Export
-        description: Exports the catalog hierarchy or the current list as CSV.
+        description: Exports your whole catalog as hierarchical or flat-list CSV.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Csv.Export
         source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Csv.Export/plugins.json
       - name: JSON Catalog Export
