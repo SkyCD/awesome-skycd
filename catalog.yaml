@@ -324,6 +324,10 @@ categories:
         description: Generates NFO files and formatted descriptions from editable catalog templates.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.GenDesc
         source_url: https://skycd.github.io/SkyCD.Plugin.Feature.GenDesc/plugins.json
+      - name: Loans
+        description: Tracks catalog loans and borrowers and imports and exports vCard contacts.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Loans
+        source_url: https://skycd.github.io/SkyCD.Plugin.Feature.Loans/plugins.json
       - name: Locations
         description: Manages storage locations and adds the location column and search field to catalogs.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Locations
