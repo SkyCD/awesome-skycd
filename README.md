@@ -37,6 +37,7 @@ Provide automatic translation methods that SkyCD plugins can use.
 
 Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
 
+- [GenDesc](https://github.com/SkyCD/SkyCD.Plugin.Feature.GenDesc) - Generates NFO files and formatted descriptions from editable catalog templates.
 - [Locations](https://github.com/SkyCD/SkyCD.Plugin.Feature.Locations) - Manages storage locations and adds the location column and search field to catalogs.
 - [Motion Detector](https://github.com/SkyCD/SkyCD.Plugin.Feature.MotionDetector) - Captures images and video when motion is detected in cameras, files, or network streams.
 - [Software License Inventory](https://github.com/SkyCD/SkyCD.Plugin.Feature.LicenseInventory) - Imports, lists, and exports software license and subscription records.

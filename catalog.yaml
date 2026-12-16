@@ -320,6 +320,10 @@ categories:
   - name: Feature plugins
     description: Small additions that make the app more pleasant to live in, like a built-in web browser opened from the Tools menu. They do not read files; they add a handy tool or a missing window to the interface.
     items:
+      - name: GenDesc
+        description: Generates NFO files and formatted descriptions from editable catalog templates.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.GenDesc
+        source_url: https://skycd.github.io/SkyCD.Plugin.Feature.GenDesc/plugins.json
       - name: Loans
         description: Tracks catalog loans and borrowers and imports and exports vCard contacts.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Loans
