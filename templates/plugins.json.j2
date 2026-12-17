@@ -1,7 +1,16 @@
 {%- set ns = namespace(sources=[]) -%}
 {%- for category in categories -%}
+{%- if 'items' in category -%}
 {%- for item in category['items'] -%}
 {%- set ns.sources = ns.sources + [item.source_url] -%}
 {%- endfor -%}
+{%- endif -%}
+{%- if 'subsections' in category -%}
+{%- for subsection in category['subsections'] -%}
+{%- for item in subsection['items'] -%}
+{%- set ns.sources = ns.sources + [item.source_url] -%}
+{%- endfor -%}
+{%- endfor -%}
+{%- endif -%}
 {%- endfor -%}
 {{ ns.sources | tojson }}

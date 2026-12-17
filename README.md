@@ -9,6 +9,8 @@ SkyCD plugins are distributed by their publishers as NuGet feeds described by a 
 - [Automatic translation plugins](#automatic-translation-plugins)
 - [Feature plugins](#feature-plugins)
 - [File format plugins](#file-format-plugins)
+  - [Catalog formats](#catalog-formats)
+  - [Exporter plugins](#exporter-plugins)
 - [Filtering plugins](#filtering-plugins)
 - [Internet source plugins](#internet-source-plugins)
 - [Metadata plugins](#metadata-plugins)
@@ -52,6 +54,10 @@ Small additions that make the app more pleasant to live in, like a built-in web 
 
 Open catalogs saved by other disk-cataloguing tools and import their contents. The same plugins import, export and save catalog formats, including playlists where supported, so an existing collection can move in and be saved in the format another program expects.
 
+### Catalog formats
+
+Open and save catalogs and playlists in SkyCD and other cataloguing formats.
+
 - [abeMeda](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AbeMeda) - Imports abeMeda and NeoFinder catalogs.
 - [Advanced Disk Catalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AdvancedDiskCatalog) - Imports ElcomSoft Advanced Disk Catalog databases.
 - [Basenji](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Basenji) - Imports Basenji databases.
@@ -61,31 +67,36 @@ Open catalogs saved by other disk-cataloguing tools and import their contents. T
 - [CdCat Hyper Catalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCat) - Imports CdCat catalogs.
 - [CDCollect](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCollect) - Opens and saves CDCollect catalogs.
 - [CDPlayer.ini](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDPlayer) - Imports CDPlayer.ini databases.
-- [CSV Catalog and List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Csv.Export) - Exports your whole catalog as hierarchical or flat-list CSV.
 - [Disk Explorer Professional](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskExplorer) - Imports Disk Explorer catalogs and reports.
 - [DiskBase](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskBase) - Imports DiskBase catalogs.
 - [DiskCatalogMaker](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskCatalogMaker) - Imports DiskCatalogMaker catalogs.
 - [Easy Disk Catalog Maker](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.EasyDiskCatalog) - Imports Easy Disk Catalog databases.
 - [GCstar](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.GCstar) - Imports GCstar collections.
-- [HTML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Html.Export) - Exports the catalog as a browsable HTML document.
-- [JSON Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Json.Export) - Exports the catalog in the SkyCD JSON format.
 - [Katalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Katalog) - Imports Katalog collections.
 - [Legacy SkyCD Formats](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.LegacySkyCD) - Opens and saves legacy SkyCD text and VB6 binary SCD catalogs.
 - [Librer](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Librer) - Imports Librer disk databases.
-- [Markdown Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Markdown.Export) - Exports the catalog as a Markdown document.
-- [Microsoft Access List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Access.Export) - Exports your whole catalog to a Microsoft Access database.
 - [MyCatalogue](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.MyCatalogue) - Imports MyCatalogue databases.
 - [Native SkyCD Format](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.NativeSkyCD) - Opens ASCD 1.0 and 2.0 catalogs and saves in 2.0.
-- [Plain Text List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export) - Exports your whole catalog as aligned or tab-delimited text.
 - [Playlists](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Playlist) - Reads and writes playlists.
 - [SkyCD Compressed Text Format](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CompressedTextSkyCD) - Opens and saves compressed SkyCD text catalogs (.cscd).
 - [Smart CD Catalog PRO](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.SmartCDCatalogPro) - Imports Smart CD Catalog PRO files.
 - [TAR Archive Index](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Tar) - Lists TAR archive contents.
 - [Tellico](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Tellico) - Imports Tellico collections.
-- [TOML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Toml.Export) - Exports the catalog in the SkyCD TOML format.
 - [Virtual Volumes View](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Vvv) - Imports Virtual Volumes View exports.
 - [Where Is It?](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WhereIsIt) - Imports Where Is It? reports.
 - [WinCatalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WinCatalog) - Imports WinCatalog databases.
+
+### Exporter plugins
+
+Export catalogs to document, database and data formats for use outside SkyCD.
+
+- [CSV Catalog and List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Csv.Export) - Exports your whole catalog as hierarchical or flat-list CSV.
+- [HTML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Html.Export) - Exports the catalog as a browsable HTML document.
+- [JSON Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Json.Export) - Exports the catalog in the SkyCD JSON format.
+- [Markdown Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Markdown.Export) - Exports the catalog as a Markdown document.
+- [Microsoft Access List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Access.Export) - Exports your whole catalog to a Microsoft Access database.
+- [Plain Text List Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.PlainText.Export) - Exports your whole catalog as aligned or tab-delimited text.
+- [TOML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Toml.Export) - Exports the catalog in the SkyCD TOML format.
 - [XML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Xml.Export) - Exports your whole catalog as hierarchical or flat-list XML.
 - [YAML Catalog Export](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Yaml.Export) - Exports the catalog in the SkyCD YAML format.
 

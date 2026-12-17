@@ -161,6 +161,56 @@ test('rejects duplicate category names ignoring case', () => {
   assert.ok(catalogErrorsFor(value).length > 0);
 });
 
+test('accepts a category with subsections', () => {
+  const value = catalog([
+    category({
+      items: undefined,
+      subsections: [
+        { name: 'Readers', description: 'Open catalogs.', items: [item()] },
+        { name: 'Exporters', description: 'Export catalogs.', items: [item({ name: 'Export plugin', source_url: 'https://skycd.github.io/SkyCD.Plugin.Sample.Export/plugins.json' })] },
+      ],
+    }),
+  ]);
+  assert.deepEqual(catalogErrorsFor(value), []);
+});
+
+test('rejects categories with both items and subsections or neither', () => {
+  const both = category({ subsections: [{ name: 'Exporters', description: 'Export catalogs.', items: [item()] }] });
+  assert.ok(catalogErrorsFor(catalog([both])).length > 0);
+
+  const neither = { name: 'Samples', description: 'Samples.' };
+  assert.ok(catalogErrorsFor(catalog([neither])).length > 0);
+});
+
+test('rejects malformed subsections and duplicate subsection names', () => {
+  const malformed = category({
+    items: undefined,
+    subsections: [{ name: 'Readers', description: 'Open catalogs.', items: [item()] }, { name: 'Exporters', description: 'Export catalogs.' }],
+  });
+  assert.ok(catalogErrorsFor(catalog([malformed])).length > 0);
+
+  const duplicate = category({
+    items: undefined,
+    subsections: [
+      { name: 'Readers', description: 'Open catalogs.', items: [item()] },
+      { name: 'readers', description: 'Open more catalogs.', items: [item({ name: 'Other', source_url: 'https://example.com/other.json' })] },
+    ],
+  });
+  assert.ok(catalogErrorsFor(catalog([duplicate])).length > 0);
+});
+
+test('rejects subsections named like categories', () => {
+  const value = catalog([
+    category({ name: 'Readers', description: 'Open catalogs.', items: [] }),
+    category({
+      name: 'Samples',
+      items: undefined,
+      subsections: [{ name: 'Readers', description: 'Open catalogs.', items: [item()] }],
+    }),
+  ]);
+  assert.ok(catalogErrorsFor(value).length > 0);
+});
+
 test('rejects a malformed item', () => {
   assert.ok(catalogErrorsFor(catalog([{ name: 'Samples', description: 'Samples.', items: ['Sample'] }])).length > 0);
 });
@@ -226,13 +276,17 @@ test('collects source urls in document order', () => {
   const value = {
     categories: [
       { name: 'One', description: 'First.', items: [item({ source_url: 'https://example.com/a.json' }), item({ name: 'B', source_url: 'https://example.com/b.json' })] },
-      { name: 'Two', description: 'Second.', items: [item({ name: 'C', source_url: 'https://example.com/c.json' })] },
+      { name: 'Two', description: 'Second.', subsections: [
+        { name: 'Readers', description: 'Reads.', items: [item({ name: 'C', source_url: 'https://example.com/c.json' })] },
+        { name: 'Exporters', description: 'Exports.', items: [item({ name: 'D', source_url: 'https://example.com/d.json' })] },
+      ] },
     ],
   };
   assert.deepEqual(collectSourceUrls(value), [
     'https://example.com/a.json',
     'https://example.com/b.json',
     'https://example.com/c.json',
+    'https://example.com/d.json',
   ]);
 });
 
@@ -246,4 +300,10 @@ test('the repository catalog.yaml is valid', () => {
   const sources = collectSourceUrls(data);
   assert.ok(sources.length > 0);
   assert.deepEqual(validateCatalog(sources).errors, []);
+
+  const formats = data.categories.find((entry) => entry.name === 'File format plugins');
+  assert.deepEqual(formats.subsections.map((subsection) => subsection.name), ['Catalog formats', 'Exporter plugins']);
+  assert.ok(formats.subsections.every((subsection) => subsection.items.length > 0));
+  assert.ok(formats.subsections[0].items.every((entry) => !entry.project_url.endsWith('.Export')));
+  assert.ok(formats.subsections[1].items.every((entry) => entry.project_url.endsWith('.Export')));
 });

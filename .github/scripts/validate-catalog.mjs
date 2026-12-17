@@ -57,35 +57,25 @@ export function validateCatalogData(value) {
   }
 
   const seenCategories = new Map();
+  const seenSubsections = new Map();
   const seenSources = new Map();
 
-  value.categories.forEach((category, categoryIndex) => {
-    const at = `categories[${categoryIndex}]`;
-    if (!isMapping(category)) {
-      errors.push(`${at}: must be a mapping`);
+  const validateName = (value, at) => {
+    if (!validateSingleLine(value, at, errors)) return null;
+    return value.toLowerCase();
+  };
+
+  const validateItems = (items, at) => {
+    if (!Array.isArray(items)) {
+      errors.push(`${at}: must be an array`);
       return;
     }
-
-    if (validateSingleLine(category.name, `${at}.name`, errors)) {
-      const key = category.name.toLowerCase();
-      if (seenCategories.has(key)) {
-        errors.push(`${at}.name: duplicates categories[${seenCategories.get(key)}] (${category.name})`);
-      } else {
-        seenCategories.set(key, categoryIndex);
-      }
-    }
-    validateSingleLine(category.description, `${at}.description`, errors);
-
-    if (!Array.isArray(category['items'])) {
-      errors.push(`${at}.items: must be an array`);
-      return;
-    }
-    if (category['items'].length === 0) {
-      warnings.push(`${at}: category has no items`);
+    if (items.length === 0) {
+      warnings.push(`${at}: has no items`);
     }
 
-    category['items'].forEach((item, itemIndex) => {
-      const itemAt = `${at}.items[${itemIndex}]`;
+    items.forEach((item, itemIndex) => {
+      const itemAt = `${at}[${itemIndex}]`;
       if (!isMapping(item)) {
         errors.push(`${itemAt}: must be a mapping`);
         return;
@@ -105,6 +95,66 @@ export function validateCatalogData(value) {
         }
       }
     });
+  };
+
+  value.categories.forEach((category, categoryIndex) => {
+    const at = `categories[${categoryIndex}]`;
+    if (!isMapping(category)) {
+      errors.push(`${at}: must be a mapping`);
+      return;
+    }
+
+    const categoryKey = validateName(category.name, `${at}.name`);
+    if (categoryKey !== null) {
+      if (seenCategories.has(categoryKey)) {
+        errors.push(`${at}.name: duplicates categories[${seenCategories.get(categoryKey)}] (${category.name})`);
+      } else {
+        seenCategories.set(categoryKey, categoryIndex);
+      }
+    }
+    validateSingleLine(category.description, `${at}.description`, errors);
+
+    const hasItems = category['items'] !== undefined;
+    const hasSubsections = category['subsections'] !== undefined;
+    if (hasItems === hasSubsections) {
+      errors.push(`${at}: must have exactly one of items or subsections`);
+      return;
+    }
+
+    if (hasItems) {
+      validateItems(category['items'], `${at}.items`);
+      return;
+    }
+
+    const subsections = category['subsections'];
+    if (!Array.isArray(subsections)) {
+      errors.push(`${at}.subsections: must be an array`);
+      return;
+    }
+    if (subsections.length === 0) {
+      warnings.push(`${at}: category has no subsections`);
+    }
+
+    subsections.forEach((subsection, subsectionIndex) => {
+      const subsectionAt = `${at}.subsections[${subsectionIndex}]`;
+      if (!isMapping(subsection)) {
+        errors.push(`${subsectionAt}: must be a mapping`);
+        return;
+      }
+
+      const subsectionKey = validateName(subsection.name, `${subsectionAt}.name`);
+      if (subsectionKey !== null) {
+        if (seenCategories.has(subsectionKey)) {
+          errors.push(`${subsectionAt}.name: duplicates categories[${seenCategories.get(subsectionKey)}] (${subsection.name})`);
+        } else if (seenSubsections.has(subsectionKey)) {
+          errors.push(`${subsectionAt}.name: duplicates ${seenSubsections.get(subsectionKey)} (${subsection.name})`);
+        } else {
+          seenSubsections.set(subsectionKey, `${subsectionAt}.name`);
+        }
+      }
+      validateSingleLine(subsection.description, `${subsectionAt}.description`, errors);
+      validateItems(subsection['items'], `${subsectionAt}.items`);
+    });
   });
 
   return { errors, warnings };
@@ -120,14 +170,22 @@ export function validateCatalogYamlText(text) {
   return validateCatalogData(value);
 }
 
+export function categoryItems(category) {
+  if (!isMapping(category)) return [];
+  if (Array.isArray(category['items'])) return category['items'];
+  if (!Array.isArray(category['subsections'])) return [];
+  return category['subsections'].flatMap((subsection) =>
+    isMapping(subsection) && Array.isArray(subsection['items']) ? subsection['items'] : [],
+  );
+}
+
 export function collectSourceUrls(value) {
   if (!isMapping(value) || !Array.isArray(value.categories)) return [];
-  return value.categories.flatMap((category) => {
-    if (!isMapping(category) || !Array.isArray(category['items'])) return [];
-    return category['items']
+  return value.categories.flatMap((category) =>
+    categoryItems(category)
       .filter((item) => isMapping(item))
-      .map((item) => item.source_url);
-  });
+      .map((item) => item.source_url),
+  );
 }
 
 function validateUrl(value, at, errors, warnings) {
