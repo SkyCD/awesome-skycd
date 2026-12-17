@@ -171,7 +171,7 @@ categories:
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai
         source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Ai/plugins.json
   - name: File format plugins
-    description: Open catalogs saved by other disk-cataloguing tools and import their contents. The same plugins read and write playlists, so an existing collection can move in and, where supported, be saved in the format another program expects.
+    description: Open catalogs saved by other disk-cataloguing tools and import their contents. The same plugins import, export and save catalog formats, including playlists where supported, so an existing collection can move in and be saved in the format another program expects.
     items:
       - name: abeMeda
         description: Imports abeMeda and NeoFinder catalogs.
@@ -371,6 +371,14 @@ categories:
         description: Browse and catalog files on WebDAV and secure WebDAV servers.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.InternetSource.WebDav
         source_url: https://skycd.github.io/SkyCD.Plugin.InternetSource.WebDav/plugins.json
+      - name: FTP Internet Source
+        description: Catalogs files on FTP, FTPS and SFTP servers.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.InternetSource.Ftp
+        source_url: https://skycd.github.io/SkyCD.Plugin.InternetSource.Ftp/plugins.json
+      - name: SMB Internet Source
+        description: Catalogs files in shared folders on SMB network storage.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.InternetSource.Smb
+        source_url: https://skycd.github.io/SkyCD.Plugin.InternetSource.Smb/plugins.json
   - name: AI Providers
     description: Connect AI services and make their configured models available to SkyCD plugins.
     items:
