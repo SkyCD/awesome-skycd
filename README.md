@@ -50,7 +50,7 @@ Small additions that make the app more pleasant to live in, like a built-in web 
 
 ## File format plugins
 
-Open catalogs saved by other disk-cataloguing tools and import their contents. The same plugins read and write playlists, so an existing collection can move in and, where supported, be saved in the format another program expects.
+Open catalogs saved by other disk-cataloguing tools and import their contents. The same plugins import, export and save catalog formats, including playlists where supported, so an existing collection can move in and be saved in the format another program expects.
 
 - [abeMeda](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AbeMeda) - Imports abeMeda and NeoFinder catalogs.
 - [Advanced Disk Catalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AdvancedDiskCatalog) - Imports ElcomSoft Advanced Disk Catalog databases.
@@ -101,8 +101,10 @@ Apply rules to decide which files to include in a catalog during scans.
 
 Connect to online accounts and remote storage to import their contents into SkyCD catalogs.
 
+- [FTP Internet Source](https://github.com/SkyCD/SkyCD.Plugin.InternetSource.Ftp) - Catalogs files on FTP, FTPS and SFTP servers.
 - [MAGIX Internet Source](https://github.com/SkyCD/SkyCD.Plugin.InternetSource.Magix) - Imports registered MAGIX products, serial numbers, installers, and manuals.
 - [Purchase Inbox](https://github.com/SkyCD/SkyCD.Plugin.Feature.PurchaseInbox) - Imports software orders, invoices, and purchase links from selected IMAP folders.
+- [SMB Internet Source](https://github.com/SkyCD/SkyCD.Plugin.InternetSource.Smb) - Catalogs files in shared folders on SMB network storage.
 - [WebDAV Internet Source](https://github.com/SkyCD/SkyCD.Plugin.InternetSource.WebDav) - Browse and catalog files on WebDAV and secure WebDAV servers.
 
 
