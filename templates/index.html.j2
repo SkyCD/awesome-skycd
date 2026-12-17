@@ -58,6 +58,7 @@ main { padding-top: 3rem; padding-bottom: 2rem; }
 h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
 h1 { font-size: 2rem; margin: 0 0 1rem; }
 h2 { font-size: 1.5rem; margin-top: 2.5rem; padding-bottom: .3rem; border-bottom: 1px solid var(--border); }
+h3 { font-size: 1.2rem; margin-top: 1.75rem; }
 a { color: var(--link); }
 ul { padding-left: 1.5rem; }
 li { margin: .35rem 0; }
@@ -85,17 +86,38 @@ footer {
 <h2 id="contents">Contents</h2>
 <ul>
 {% for category in categories | sort(attribute='name', case_sensitive=false) -%}
-<li><a href="#{{ category.name | lower | replace(' ', '-') }}">{{ category.name | e }}</a></li>
+<li><a href="#{{ category.name | lower | replace(' ', '-') }}">{{ category.name | e }}</a>
+{% if 'subsections' in category -%}
+<ul>
+{% for subsection in category['subsections'] -%}
+<li><a href="#{{ subsection.name | lower | replace(' ', '-') }}">{{ subsection.name | e }}</a></li>
+{% endfor -%}
+</ul>
+{% endif -%}
+</li>
 {% endfor -%}
 </ul>
 {% for category in categories | sort(attribute='name', case_sensitive=false) %}
 <h2 id="{{ category.name | lower | replace(' ', '-') }}">{{ category.name | e }}</h2>
 <p>{{ category.description | e }}</p>
+{% if 'items' in category -%}
 <ul>
 {% for item in category['items'] | sort(attribute='name', case_sensitive=false) -%}
 <li><a href="{{ item.project_url | e }}">{{ item.name | e }}</a> - {{ item.description | e }}</li>
 {% endfor -%}
 </ul>
+{% endif -%}
+{% if 'subsections' in category -%}
+{% for subsection in category['subsections'] -%}
+<h3 id="{{ subsection.name | lower | replace(' ', '-') }}">{{ subsection.name | e }}</h3>
+<p>{{ subsection.description | e }}</p>
+<ul>
+{% for item in subsection['items'] | sort(attribute='name', case_sensitive=false) -%}
+<li><a href="{{ item.project_url | e }}">{{ item.name | e }}</a> - {{ item.description | e }}</li>
+{% endfor -%}
+</ul>
+{% endfor -%}
+{% endif -%}
 {% endfor %}
 <h2 id="how-this-list-works">How this list works</h2>
 <p>Every entry links to the publisher who makes the plugin. SkyCD reads that publisher's manifest, shows the plugin in its built-in browser, and installs it from the publisher's own NuGet feed. Nothing is hosted, mirrored or reviewed here, and a listing is not an endorsement of what a plugin does.</p>

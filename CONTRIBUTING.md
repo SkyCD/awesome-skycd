@@ -1,6 +1,6 @@
 # Contributing to the SkyCD plugin directory
 
-This repository has one source of truth: [`catalog.yaml`](catalog.yaml). It groups plugins into categories; every category has a name and a one-line description, and every item has a name, a one-line description, a public project URL and a publisher-owned manifest URL.
+This repository has one source of truth: [`catalog.yaml`](catalog.yaml). It groups plugins into categories; every category has a name and a one-line description, and every item has a name, a one-line description, a public project URL and a publisher-owned manifest URL. Large categories can be divided into named subsections.
 
 `README.md` is generated from that file and refreshed by CI after each merge. The render workflow publishes the HTML catalog, Markdown list and `plugins.json` to GitHub Pages.
 
@@ -17,9 +17,28 @@ categories:
         description: Reads example facts from example files.
         project_url: https://github.com/example/example-plugin
         source_url: https://example.github.io/example-plugin/plugins.json
+  - name: File format plugins
+    description: Open, import, export and save catalogs in supported formats.
+    subsections:
+      - name: Catalog formats
+        description: Open and save catalogs and playlists.
+        items:
+          - name: Example format plugin
+            description: Opens and saves example catalogs.
+            project_url: https://github.com/example/format-plugin
+            source_url: https://example.github.io/format-plugin/plugins.json
+      - name: Exporter plugins
+        description: Export catalogs to document, database and data formats.
+        items:
+          - name: Example exporter
+            description: Exports catalogs as example documents.
+            project_url: https://github.com/example/export-plugin
+            source_url: https://example.github.io/export-plugin/plugins.json
 ```
 
 - A category needs `name` (the heading shown on the page) and `description` (a short explanation on one line, usually one or two sentences, of what the category covers).
+- A category has either `items` or `subsections`, not both. Each subsection has its own `name`, `description` and `items`.
+- Subsection names are headings, so they must be unique across the catalog, just like category names.
 - `name` is the display name shown in the list and in the app.
 - `description` is one short sentence on one line, taken from or consistent with the manifest summary.
 - `project_url` is the public project page: a repository, website or documentation page.
@@ -73,7 +92,7 @@ Each proposed source is reviewed against all of the following. A catalog that pa
 
 4. Open a pull request using the template checklist. Include the publisher, the ownership evidence, the manifest URL, the public project page and the license.
 
-CI rejects a pull request when the YAML is malformed, a field is missing, empty or not a single line, a URL is not an absolute HTTPS URL, two items share a source URL, or two categories share a name. Every category needs a name and a description. CI renders the Pages templates and validates the generated catalog array on pull requests. Publication starts when changes land on main.
+CI rejects a pull request when the YAML is malformed, a field is missing, empty or not a single line, a URL is not an absolute HTTPS URL, two items share a source URL, or two categories or subsections share a name. Every category and subsection needs a name and a description, and a category must have either `items` or `subsections`. CI renders the Pages templates and validates the generated catalog array on pull requests. Publication starts when changes land on main.
 
 CI installs only the pinned YAML parser with lifecycle scripts disabled. It runs no package scripts and never executes plugin code.
 

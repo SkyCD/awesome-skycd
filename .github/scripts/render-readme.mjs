@@ -12,6 +12,10 @@ const byName = (a, b) => {
 };
 const anchor = (name) => name.toLowerCase().replaceAll(' ', '-');
 
+const itemLines = (items) => [...items].sort(byName).map((item) =>
+  `- [${item.name}](${item.project_url}) - ${item.description}`,
+);
+
 const categories = [...catalog.categories].sort(byName);
 const lines = [
   '<!-- Generated from catalog.yaml by .github/scripts/render-readme.mjs. CI refreshes this file; edit catalog.yaml instead. -->',
@@ -25,16 +29,22 @@ const lines = [
 
 for (const category of categories) {
   lines.push(`- [${category.name}](#${anchor(category.name)})`);
+  for (const subsection of category.subsections ?? []) {
+    lines.push(`  - [${subsection.name}](#${anchor(subsection.name)})`);
+  }
 }
 
 lines.push('', '');
 
 for (const category of categories) {
   lines.push(`## ${category.name}`, '', category.description, '');
-  for (const item of [...category.items].sort(byName)) {
-    lines.push(`- [${item.name}](${item.project_url}) - ${item.description}`);
+  if (category.items) {
+    lines.push(...itemLines(category.items), '');
   }
-  lines.push('', '');
+  for (const subsection of category.subsections ?? []) {
+    lines.push(`### ${subsection.name}`, '', subsection.description, '', ...itemLines(subsection.items), '');
+  }
+  lines.push('');
 }
 
 lines.push(
