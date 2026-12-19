@@ -171,77 +171,77 @@ categories:
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Metadata.Ai
         source_url: https://skycd.github.io/SkyCD.Plugin.Metadata.Ai/plugins.json
   - name: File format plugins
-    description: Open catalogs saved by other disk-cataloguing tools and import their contents. The same plugins import, export and save catalog formats, including playlists where supported, so an existing collection can move in and be saved in the format another program expects.
+    description: Open catalogs saved by other disk-cataloguing tools and other supported file formats in SkyCD. The same plugins save and export catalog formats, including playlists where supported, so an existing collection can be saved in the format another program expects.
     subsections:
       - name: Catalog formats
         description: Open and save catalogs and playlists in SkyCD and other cataloguing formats.
         items:
-          - name: abeMeda
-            description: Imports abeMeda and NeoFinder catalogs.
+          - name: abeMeda Fileformats (readonly)
+            description: Opens abeMeda and NeoFinder catalogs.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AbeMeda
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.AbeMeda/plugins.json
-          - name: Advanced Disk Catalog
-            description: Imports ElcomSoft Advanced Disk Catalog databases.
+          - name: Advanced Disk Catalog Fileformats (readonly)
+            description: Opens ElcomSoft Advanced Disk Catalog databases.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AdvancedDiskCatalog
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.AdvancedDiskCatalog/plugins.json
-          - name: Basenji
-            description: Imports Basenji databases.
+          - name: Basenji Fileformats (readonly)
+            description: Opens Basenji databases.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Basenji
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Basenji/plugins.json
-          - name: Broken X Disk Manager
+          - name: Broken X Disk Manager Fileformats
             description: Opens and saves Broken X databases.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.BrokenX
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.BrokenX/plugins.json
-          - name: Cathy
-            description: Imports Cathy catalogs.
+          - name: Cathy Fileformats (readonly)
+            description: Opens Cathy catalogs.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Cathy
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Cathy/plugins.json
-          - name: CD Catalog Expert
+          - name: CD Catalog Expert Fileformats
             description: Opens and saves CD Catalog Expert files.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCatalogExpert
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.CDCatalogExpert/plugins.json
-          - name: CdCat Hyper Catalog
-            description: Imports CdCat catalogs.
+          - name: CdCat Hyper Catalog Fileformats (readonly)
+            description: Opens CdCat catalogs.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCat
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.CDCat/plugins.json
-          - name: CDCollect
+          - name: CDCollect Fileformats
             description: Opens and saves CDCollect catalogs.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCollect
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.CDCollect/plugins.json
-          - name: CDPlayer.ini
-            description: Imports CDPlayer.ini databases.
+          - name: CDPlayer.ini Fileformats (readonly)
+            description: Opens CDPlayer.ini databases.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDPlayer
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.CDPlayer/plugins.json
-          - name: Disk Explorer Professional
-            description: Imports Disk Explorer catalogs and reports.
+          - name: Disk Explorer Professional Fileformats
+            description: Opens Disk Explorer catalogs and reports; saves XML reports.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskExplorer
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.DiskExplorer/plugins.json
-          - name: DiskBase
-            description: Imports DiskBase catalogs.
+          - name: DiskBase Fileformats (readonly)
+            description: Opens DiskBase catalogs.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskBase
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.DiskBase/plugins.json
-          - name: DiskCatalogMaker
-            description: Imports DiskCatalogMaker catalogs.
+          - name: DiskCatalogMaker Fileformats (readonly)
+            description: Opens DiskCatalogMaker catalogs.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskCatalogMaker
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.DiskCatalogMaker/plugins.json
-          - name: Easy Disk Catalog Maker
-            description: Imports Easy Disk Catalog databases.
+          - name: Easy Disk Catalog Maker Fileformats (readonly)
+            description: Opens Easy Disk Catalog databases.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.EasyDiskCatalog
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.EasyDiskCatalog/plugins.json
-          - name: GCstar
-            description: Imports GCstar collections.
+          - name: GCstar Fileformats (readonly)
+            description: Opens GCstar collections.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.GCstar
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.GCstar/plugins.json
-          - name: Katalog
-            description: Imports Katalog collections.
+          - name: Katalog Fileformats (readonly)
+            description: Opens Katalog collections.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Katalog
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Katalog/plugins.json
-          - name: Librer
-            description: Imports Librer disk databases.
+          - name: Librer Fileformats (readonly)
+            description: Opens Librer disk databases.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Librer
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Librer/plugins.json
-          - name: MyCatalogue
-            description: Imports MyCatalogue databases.
+          - name: MyCatalogue Fileformats (readonly)
+            description: Opens MyCatalogue databases.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.MyCatalogue
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.MyCatalogue/plugins.json
           - name: Native SkyCD Format
@@ -260,28 +260,28 @@ categories:
             description: Opens and saves compressed SkyCD text catalogs (.cscd).
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CompressedTextSkyCD
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.CompressedTextSkyCD/plugins.json
-          - name: Smart CD Catalog PRO
-            description: Imports Smart CD Catalog PRO files.
+          - name: Smart CD Catalog PRO Fileformats (readonly)
+            description: Opens Smart CD Catalog PRO files.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.SmartCDCatalogPro
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.SmartCDCatalogPro/plugins.json
           - name: TAR Archive Index
             description: Lists TAR archive contents.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Tar
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Tar/plugins.json
-          - name: Tellico
-            description: Imports Tellico collections.
+          - name: Tellico Fileformats (readonly)
+            description: Opens Tellico collections.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Tellico
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Tellico/plugins.json
-          - name: Virtual Volumes View
-            description: Imports Virtual Volumes View exports.
+          - name: Virtual Volumes View Fileformats (readonly)
+            description: Opens Virtual Volumes View exports.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Vvv
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.Vvv/plugins.json
-          - name: Where Is It?
-            description: Imports Where Is It? reports.
+          - name: Where Is It? Fileformats (readonly)
+            description: Opens Where Is It? reports.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WhereIsIt
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.WhereIsIt/plugins.json
-          - name: WinCatalog
-            description: Imports WinCatalog databases.
+          - name: WinCatalog Fileformats (readonly)
+            description: Opens WinCatalog databases.
             project_url: https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WinCatalog
             source_url: https://skycd.github.io/SkyCD.Plugin.FileFormat.WinCatalog/plugins.json
       - name: Exporter plugins
