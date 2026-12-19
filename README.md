@@ -52,39 +52,39 @@ Small additions that make the app more pleasant to live in, like a built-in web 
 
 ## File format plugins
 
-Open catalogs saved by other disk-cataloguing tools and import their contents. The same plugins import, export and save catalog formats, including playlists where supported, so an existing collection can move in and be saved in the format another program expects.
+Open catalogs saved by other disk-cataloguing tools and other supported file formats in SkyCD. The same plugins save and export catalog formats, including playlists where supported, so an existing collection can be saved in the format another program expects.
 
 ### Catalog formats
 
 Open and save catalogs and playlists in SkyCD and other cataloguing formats.
 
-- [abeMeda](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AbeMeda) - Imports abeMeda and NeoFinder catalogs.
-- [Advanced Disk Catalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AdvancedDiskCatalog) - Imports ElcomSoft Advanced Disk Catalog databases.
-- [Basenji](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Basenji) - Imports Basenji databases.
-- [Broken X Disk Manager](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.BrokenX) - Opens and saves Broken X databases.
-- [Cathy](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Cathy) - Imports Cathy catalogs.
-- [CD Catalog Expert](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCatalogExpert) - Opens and saves CD Catalog Expert files.
-- [CdCat Hyper Catalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCat) - Imports CdCat catalogs.
-- [CDCollect](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCollect) - Opens and saves CDCollect catalogs.
-- [CDPlayer.ini](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDPlayer) - Imports CDPlayer.ini databases.
-- [Disk Explorer Professional](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskExplorer) - Imports Disk Explorer catalogs and reports.
-- [DiskBase](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskBase) - Imports DiskBase catalogs.
-- [DiskCatalogMaker](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskCatalogMaker) - Imports DiskCatalogMaker catalogs.
-- [Easy Disk Catalog Maker](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.EasyDiskCatalog) - Imports Easy Disk Catalog databases.
-- [GCstar](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.GCstar) - Imports GCstar collections.
-- [Katalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Katalog) - Imports Katalog collections.
+- [abeMeda Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AbeMeda) - Opens abeMeda and NeoFinder catalogs.
+- [Advanced Disk Catalog Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.AdvancedDiskCatalog) - Opens ElcomSoft Advanced Disk Catalog databases.
+- [Basenji Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Basenji) - Opens Basenji databases.
+- [Broken X Disk Manager Fileformats](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.BrokenX) - Opens and saves Broken X databases.
+- [Cathy Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Cathy) - Opens Cathy catalogs.
+- [CD Catalog Expert Fileformats](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCatalogExpert) - Opens and saves CD Catalog Expert files.
+- [CdCat Hyper Catalog Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCat) - Opens CdCat catalogs.
+- [CDCollect Fileformats](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDCollect) - Opens and saves CDCollect catalogs.
+- [CDPlayer.ini Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CDPlayer) - Opens CDPlayer.ini databases.
+- [Disk Explorer Professional Fileformats](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskExplorer) - Opens Disk Explorer catalogs and reports; saves XML reports.
+- [DiskBase Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskBase) - Opens DiskBase catalogs.
+- [DiskCatalogMaker Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.DiskCatalogMaker) - Opens DiskCatalogMaker catalogs.
+- [Easy Disk Catalog Maker Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.EasyDiskCatalog) - Opens Easy Disk Catalog databases.
+- [GCstar Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.GCstar) - Opens GCstar collections.
+- [Katalog Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Katalog) - Opens Katalog collections.
 - [Legacy SkyCD Formats](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.LegacySkyCD) - Opens and saves legacy SkyCD text and VB6 binary SCD catalogs.
-- [Librer](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Librer) - Imports Librer disk databases.
-- [MyCatalogue](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.MyCatalogue) - Imports MyCatalogue databases.
+- [Librer Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Librer) - Opens Librer disk databases.
+- [MyCatalogue Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.MyCatalogue) - Opens MyCatalogue databases.
 - [Native SkyCD Format](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.NativeSkyCD) - Opens ASCD 1.0 and 2.0 catalogs and saves in 2.0.
 - [Playlists](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Playlist) - Reads and writes playlists.
 - [SkyCD Compressed Text Format](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.CompressedTextSkyCD) - Opens and saves compressed SkyCD text catalogs (.cscd).
-- [Smart CD Catalog PRO](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.SmartCDCatalogPro) - Imports Smart CD Catalog PRO files.
+- [Smart CD Catalog PRO Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.SmartCDCatalogPro) - Opens Smart CD Catalog PRO files.
 - [TAR Archive Index](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Tar) - Lists TAR archive contents.
-- [Tellico](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Tellico) - Imports Tellico collections.
-- [Virtual Volumes View](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Vvv) - Imports Virtual Volumes View exports.
-- [Where Is It?](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WhereIsIt) - Imports Where Is It? reports.
-- [WinCatalog](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WinCatalog) - Imports WinCatalog databases.
+- [Tellico Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Tellico) - Opens Tellico collections.
+- [Virtual Volumes View Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.Vvv) - Opens Virtual Volumes View exports.
+- [Where Is It? Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WhereIsIt) - Opens Where Is It? reports.
+- [WinCatalog Fileformats (readonly)](https://github.com/SkyCD/SkyCD.Plugin.FileFormat.WinCatalog) - Opens WinCatalog databases.
 
 ### Exporter plugins
 
