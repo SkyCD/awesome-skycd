@@ -47,6 +47,7 @@ Small additions that make the app more pleasant to live in, like a built-in web 
 - [Motion Detector](https://github.com/SkyCD/SkyCD.Plugin.Feature.MotionDetector) - Captures images and video when motion is detected in cameras, files, or network streams.
 - [Software License Inventory](https://github.com/SkyCD/SkyCD.Plugin.Feature.LicenseInventory) - Imports, lists, and exports software license and subscription records.
 - [Split Catalog](https://github.com/SkyCD/SkyCD.Plugin.Feature.Split) - Splits the open catalog into numbered part catalogs.
+- [Tags](https://github.com/SkyCD/SkyCD.Plugin.Feature.Tags) - Manage reusable catalog tags and item assignments.
 - [Web Browser](https://github.com/SkyCD/SkyCD.Plugin.Feature.WebBrowser) - Opens a built-in web browser.
 
 
