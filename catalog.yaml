@@ -358,6 +358,10 @@ categories:
         description: Splits the open catalog into numbered part catalogs.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Split
         source_url: https://skycd.github.io/SkyCD.Plugin.Feature.Split/plugins.json
+      - name: Tags
+        description: Manage reusable catalog tags and item assignments.
+        project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.Tags
+        source_url: https://skycd.github.io/SkyCD.Plugin.Feature.Tags/plugins.json
       - name: Web Browser
         description: Opens a built-in web browser.
         project_url: https://github.com/SkyCD/SkyCD.Plugin.Feature.WebBrowser
